@@ -1,0 +1,35 @@
+# Ignore build output directory
+/build
+/export
+
+# Ignore object files and dependent files
+.o
+.d
+
+#Ignore logs folder and log files
+/logs
+.log
+
+#Ignore lock files
+.lock
+
+.bin
+.pdi
+.vitisWorkspace.json
+
+_ide/logs
+_ide/.wsdata
+
+/A_docs
+/A_FPGA_sim/__*
+__pycache__
+
+/*.cache
+/*.runs
+/*.gen
+/*.hw
+/*.ip_user_files
+/.rigel_lopper
+/.Xil
+/extracted
+/*.sim

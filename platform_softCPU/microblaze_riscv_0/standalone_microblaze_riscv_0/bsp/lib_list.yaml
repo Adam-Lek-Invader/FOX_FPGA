@@ -1,0 +1,15 @@
+microblaze_riscv_0:
+  standalone:
+    xiltimer:
+      description: Xiltimer library provides generic timer interface for the timer IP's.
+      depends_libs: []
+      path:
+      - G:\PROGRAMY\Vivado\2026.1\Vitis\data\embeddedsw\lib\sw_services\xiltimer_v2_4
+      examples: {}
+  freertos:
+    xiltimer:
+      description: Xiltimer library provides generic timer interface for the timer IP's.
+      depends_libs: []
+      path:
+      - G:\PROGRAMY\Vivado\2026.1\Vitis\data\embeddedsw\lib\sw_services\xiltimer_v2_4
+      examples: {}

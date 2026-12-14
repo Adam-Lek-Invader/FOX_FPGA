@@ -1,0 +1,2209 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x30CA04376839F871",
+      "device": "xc7a100tcsg324-1",
+      "gen_directory": "../../../../FOX_FPGA.gen/sources_1/bd/softCPU",
+      "name": "softCPU",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2026.1",
+      "validated": "true"
+    },
+    "design_tree": {
+      "axi_uartlite_0": "",
+      "softCPU_block": {
+        "rst_CLK100MHZ_100M": "",
+        "reset_inv_0": "",
+        "clk_wiz_0": "",
+        "mdm_1": "",
+        "microblaze_riscv_0": "",
+        "axi_smc": "",
+        "microblaze_riscv_0_local_memory": {
+          "dlmb_v10": "",
+          "ilmb_v10": "",
+          "dlmb_bram_if_cntlr": "",
+          "ilmb_bram_if_cntlr": "",
+          "lmb_bram": ""
+        }
+      },
+      "XADC_controller_block": "",
+      "DEBUG_binaryOnLeds_0": "",
+      "RiseDetection": "",
+      "MovingSum_for_Detection": "",
+      "FIFO_of_XADC_samples": "",
+      "DEBUG_PWM_fade_0": "",
+      "DiodeReadingsFusion_0": "",
+      "ADC_averaging_0": "",
+      "MAIN_FSM_0": "",
+      "CAN_wrapper_0": "",
+      "CAN_InternalQueue_0": "",
+      "DEBUG_RGB_FSM_0": "",
+      "DEBUG_RGB_CAN_0": ""
+    },
+    "interface_ports": {
+      "usb_uart": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:uart:1.0",
+        "vlnv": "xilinx.com:interface:uart_rtl:1.0",
+        "hdl_attributes": {
+          "LOCKED": {
+            "value": "FALSE",
+            "value_src": "default"
+          }
+        },
+        "port_maps": {
+          "RxD": {
+            "physical_name": "usb_uart_rxd",
+            "direction": "I"
+          },
+          "TxD": {
+            "physical_name": "usb_uart_txd",
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "ports": {
+      "CLK100MHZ": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "softCPU_CLK100MHZ",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "led": {
+        "type": "data",
+        "direction": "O",
+        "left": "3",
+        "right": "0",
+        "parameters": {
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          }
+        }
+      },
+      "reset": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW"
+          }
+        }
+      },
+      "vp_in": {
+        "direction": "I"
+      },
+      "vn_in": {
+        "direction": "I"
+      },
+      "vaux4_p": {
+        "direction": "I"
+      },
+      "vaux4_n": {
+        "direction": "I"
+      },
+      "vaux6_p": {
+        "direction": "I"
+      },
+      "vaux6_n": {
+        "direction": "I"
+      },
+      "vaux7_p": {
+        "direction": "I"
+      },
+      "vaux5_p": {
+        "direction": "I"
+      },
+      "vaux5_n": {
+        "direction": "I"
+      },
+      "vaux7_n": {
+        "direction": "I"
+      },
+      "led0_b": {
+        "direction": "O"
+      },
+      "led2_r": {
+        "direction": "O"
+      },
+      "led2_b": {
+        "direction": "O"
+      },
+      "led2_g": {
+        "direction": "O"
+      },
+      "sw": {
+        "direction": "I",
+        "left": "3",
+        "right": "0"
+      },
+      "led3_g": {
+        "direction": "O"
+      },
+      "led3_b": {
+        "direction": "O"
+      },
+      "led3_r": {
+        "direction": "O"
+      },
+      "ck_io1": {
+        "direction": "O"
+      },
+      "ck_io0": {
+        "direction": "I"
+      }
+    },
+    "components": {
+      "axi_uartlite_0": {
+        "vlnv": "xilinx.com:ip:axi_uartlite:2.0",
+        "ip_revision": "40",
+        "xci_name": "softCPU_axi_uartlite_0_0",
+        "xci_path": "ip\\softCPU_axi_uartlite_0_0\\softCPU_axi_uartlite_0_0.xci",
+        "inst_hier_path": "axi_uartlite_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "UARTLITE_BOARD_INTERFACE": {
+            "value": "usb_uart"
+          },
+          "USE_BOARD_FLOW": {
+            "value": "true"
+          }
+        }
+      },
+      "softCPU_block": {
+        "interface_ports": {
+          "M00_AXI": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "hdl_attributes": {
+              "LOCKED": {
+                "value": "FALSE",
+                "value_src": "default"
+              }
+            }
+          }
+        },
+        "ports": {
+          "clk_out1": {
+            "type": "clk",
+            "direction": "O"
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          },
+          "peripheral_aresetn": {
+            "type": "rst",
+            "direction": "O",
+            "left": "0",
+            "right": "0"
+          },
+          "CLK100MHZ": {
+            "type": "clk",
+            "direction": "I"
+          }
+        },
+        "components": {
+          "rst_CLK100MHZ_100M": {
+            "vlnv": "xilinx.com:ip:proc_sys_reset:5.0",
+            "ip_revision": "17",
+            "xci_name": "softCPU_rst_CLK100MHZ_100M_0",
+            "xci_path": "ip\\softCPU_rst_CLK100MHZ_100M_0\\softCPU_rst_CLK100MHZ_100M_0.xci",
+            "inst_hier_path": "softCPU_block/rst_CLK100MHZ_100M",
+            "has_run_ip_tcl": "true",
+            "parameters": {
+              "RESET_BOARD_INTERFACE": {
+                "value": "reset"
+              },
+              "USE_BOARD_FLOW": {
+                "value": "true"
+              }
+            }
+          },
+          "reset_inv_0": {
+            "vlnv": "xilinx.com:inline_hdl:ilvector_logic:1.0",
+            "parameters": {
+              "C_OPERATION": {
+                "value": "not"
+              },
+              "C_SIZE": {
+                "value": "1"
+              }
+            }
+          },
+          "clk_wiz_0": {
+            "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+            "ip_revision": "19",
+            "xci_name": "softCPU_clk_wiz_0_0",
+            "xci_path": "ip\\softCPU_clk_wiz_0_0\\softCPU_clk_wiz_0_0.xci",
+            "inst_hier_path": "softCPU_block/clk_wiz_0",
+            "has_run_ip_tcl": "true",
+            "parameters": {
+              "CLKIN2_JITTER_PS": {
+                "value": "112.49000000000001"
+              },
+              "CLKOUT1_DRIVES": {
+                "value": "BUFGCE"
+              },
+              "CLKOUT1_JITTER": {
+                "value": "130.958"
+              },
+              "CLKOUT1_PHASE_ERROR": {
+                "value": "98.575"
+              },
+              "CLKOUT2_DRIVES": {
+                "value": "BUFGCE"
+              },
+              "CLKOUT3_DRIVES": {
+                "value": "BUFGCE"
+              },
+              "CLKOUT4_DRIVES": {
+                "value": "BUFGCE"
+              },
+              "CLKOUT5_DRIVES": {
+                "value": "BUFGCE"
+              },
+              "CLKOUT6_DRIVES": {
+                "value": "BUFGCE"
+              },
+              "CLKOUT7_DRIVES": {
+                "value": "BUFGCE"
+              },
+              "CLK_IN1_BOARD_INTERFACE": {
+                "value": "sys_clock"
+              },
+              "CLK_IN2_BOARD_INTERFACE": {
+                "value": "Custom"
+              },
+              "FEEDBACK_SOURCE": {
+                "value": "FDBK_AUTO"
+              },
+              "JITTER_SEL": {
+                "value": "No_Jitter"
+              },
+              "MMCM_BANDWIDTH": {
+                "value": "OPTIMIZED"
+              },
+              "MMCM_CLKFBOUT_MULT_F": {
+                "value": "10.000"
+              },
+              "MMCM_CLKIN2_PERIOD": {
+                "value": "10.000"
+              },
+              "MMCM_CLKOUT0_DIVIDE_F": {
+                "value": "10.000"
+              },
+              "MMCM_CLKOUT0_DUTY_CYCLE": {
+                "value": "0.500"
+              },
+              "MMCM_COMPENSATION": {
+                "value": "ZHOLD"
+              },
+              "PRIMITIVE": {
+                "value": "MMCM"
+              },
+              "RESET_BOARD_INTERFACE": {
+                "value": "reset"
+              },
+              "RESET_PORT": {
+                "value": "reset"
+              },
+              "RESET_TYPE": {
+                "value": "ACTIVE_HIGH"
+              },
+              "SECONDARY_SOURCE": {
+                "value": "Single_ended_clock_capable_pin"
+              },
+              "USE_BOARD_FLOW": {
+                "value": "true"
+              },
+              "USE_FREQ_SYNTH": {
+                "value": "false"
+              },
+              "USE_INCLK_SWITCHOVER": {
+                "value": "false"
+              },
+              "USE_LOCKED": {
+                "value": "false"
+              },
+              "USE_MIN_POWER": {
+                "value": "false"
+              },
+              "USE_RESET": {
+                "value": "true"
+              },
+              "USE_SAFE_CLOCK_STARTUP": {
+                "value": "true"
+              }
+            }
+          },
+          "mdm_1": {
+            "vlnv": "xilinx.com:ip:mdm_riscv:1.0",
+            "ip_revision": "8",
+            "xci_name": "softCPU_mdm_1_0",
+            "xci_path": "ip\\softCPU_mdm_1_0\\softCPU_mdm_1_0.xci",
+            "inst_hier_path": "softCPU_block/mdm_1",
+            "has_run_ip_tcl": "true"
+          },
+          "microblaze_riscv_0": {
+            "vlnv": "xilinx.com:ip:microblaze_riscv:1.0",
+            "ip_revision": "9",
+            "xci_name": "softCPU_microblaze_riscv_0_0",
+            "xci_path": "ip\\softCPU_microblaze_riscv_0_0\\softCPU_microblaze_riscv_0_0.xci",
+            "inst_hier_path": "softCPU_block/microblaze_riscv_0",
+            "has_run_ip_tcl": "true",
+            "parameters": {
+              "C_BRANCH_TARGET_CACHE_SIZE": {
+                "value": "0"
+              },
+              "C_DEBUG_ENABLED": {
+                "value": "1"
+              },
+              "C_D_AXI": {
+                "value": "1"
+              },
+              "C_D_LMB": {
+                "value": "1"
+              },
+              "C_I_LMB": {
+                "value": "1"
+              },
+              "C_OPTIMIZATION": {
+                "value": "1"
+              },
+              "C_USE_BARREL": {
+                "value": "1"
+              },
+              "C_USE_BITMAN_C": {
+                "value": "0"
+              },
+              "C_USE_COMPRESSION": {
+                "value": "1"
+              },
+              "C_USE_COUNTERS": {
+                "value": "1"
+              },
+              "C_USE_EMBEDDED": {
+                "value": "0"
+              },
+              "C_USE_FPU": {
+                "value": "0"
+              },
+              "C_USE_MULDIV": {
+                "value": "2"
+              },
+              "G_TEMPLATE_LIST": {
+                "value": "1"
+              }
+            },
+            "interface_ports": {
+              "DLMB": {
+                "bd_attributes": {
+                  "FUNCTION": {
+                    "value": "CPU",
+                    "value_src": "default"
+                  },
+                  "TYPE": {
+                    "value": "END_POINT",
+                    "value_src": "auto"
+                  }
+                },
+                "vlnv": "xilinx.com:interface:lmb_rtl:1.0",
+                "mode": "Master",
+                "address_space_ref": "Data",
+                "base_address": {
+                  "minimum": "0x00000000",
+                  "maximum": "0xFFFFFFFF",
+                  "width": "32"
+                }
+              },
+              "ILMB": {
+                "bd_attributes": {
+                  "FUNCTION": {
+                    "value": "CPU",
+                    "value_src": "default"
+                  },
+                  "TYPE": {
+                    "value": "END_POINT",
+                    "value_src": "auto"
+                  }
+                },
+                "vlnv": "xilinx.com:interface:lmb_rtl:1.0",
+                "mode": "Master",
+                "address_space_ref": "Instruction",
+                "base_address": {
+                  "minimum": "0x00000000",
+                  "maximum": "0xFFFFFFFF",
+                  "width": "32"
+                }
+              },
+              "M_AXI_DP": {
+                "bd_attributes": {
+                  "FUNCTION": {
+                    "value": "CPU",
+                    "value_src": "default"
+                  },
+                  "TYPE": {
+                    "value": "END_POINT",
+                    "value_src": "auto"
+                  }
+                },
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+                "mode": "Master",
+                "address_space_ref": "Data",
+                "base_address": {
+                  "minimum": "0x00000000",
+                  "maximum": "0xFFFFFFFF",
+                  "width": "32"
+                }
+              }
+            },
+            "addressing": {
+              "address_spaces": {
+                "Data": {
+                  "range": "4G",
+                  "width": "32"
+                },
+                "Instruction": {
+                  "range": "4G",
+                  "width": "32"
+                }
+              }
+            },
+            "hdl_attributes": {
+              "BMM_INFO_PROCESSOR": {
+                "value": "riscv > softCPU softCPU_block/microblaze_riscv_0_local_memory/dlmb_bram_if_cntlr",
+                "value_src": "default"
+              },
+              "KEEP_HIERARCHY": {
+                "value": "yes",
+                "value_src": "default"
+              }
+            }
+          },
+          "axi_smc": {
+            "vlnv": "xilinx.com:ip:smartconnect:1.0",
+            "ip_revision": "29",
+            "xci_name": "softCPU_axi_smc_0",
+            "xci_path": "ip\\softCPU_axi_smc_0\\softCPU_axi_smc_0.xci",
+            "inst_hier_path": "softCPU_block/axi_smc",
+            "has_run_ip_tcl": "true",
+            "parameters": {
+              "NUM_SI": {
+                "value": "1"
+              }
+            },
+            "interface_ports": {
+              "S00_AXI": {
+                "mode": "Slave",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+                "bridges": [
+                  "M00_AXI"
+                ],
+                "bd_attributes": {
+                  "BRIDGES": {
+                    "value": "M00_AXI",
+                    "value_src": "auto"
+                  },
+                  "TYPE": {
+                    "value": "interior",
+                    "value_src": "default"
+                  }
+                }
+              },
+              "M00_AXI": {
+                "mode": "Master",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+                "bd_attributes": {
+                  "TYPE": {
+                    "value": "interior",
+                    "value_src": "default"
+                  }
+                }
+              }
+            }
+          },
+          "microblaze_riscv_0_local_memory": {
+            "interface_ports": {
+              "DLMB": {
+                "mode": "MirroredMaster",
+                "vlnv_bus_definition": "xilinx.com:interface:lmb:1.0",
+                "vlnv": "xilinx.com:interface:lmb_rtl:1.0",
+                "hdl_attributes": {
+                  "LOCKED": {
+                    "value": "FALSE",
+                    "value_src": "default"
+                  }
+                }
+              },
+              "ILMB": {
+                "mode": "MirroredMaster",
+                "vlnv_bus_definition": "xilinx.com:interface:lmb:1.0",
+                "vlnv": "xilinx.com:interface:lmb_rtl:1.0",
+                "hdl_attributes": {
+                  "LOCKED": {
+                    "value": "FALSE",
+                    "value_src": "default"
+                  }
+                }
+              }
+            },
+            "ports": {
+              "CLK100MHZ": {
+                "type": "clk",
+                "direction": "I"
+              },
+              "SYS_Rst": {
+                "type": "rst",
+                "direction": "I"
+              }
+            },
+            "components": {
+              "dlmb_v10": {
+                "vlnv": "xilinx.com:ip:lmb_v10:3.0",
+                "ip_revision": "16",
+                "xci_name": "softCPU_dlmb_v10_0",
+                "xci_path": "ip\\softCPU_dlmb_v10_0\\softCPU_dlmb_v10_0.xci",
+                "inst_hier_path": "softCPU_block/microblaze_riscv_0_local_memory/dlmb_v10",
+                "has_run_ip_tcl": "true",
+                "interface_ports": {
+                  "LMB_Sl_0": {
+                    "bd_attributes": {
+                      "TYPE": {
+                        "value": "INTERIOR",
+                        "value_src": "auto"
+                      }
+                    }
+                  },
+                  "LMB_M": {
+                    "bd_attributes": {
+                      "BRIDGES": {
+                        "value": "LMB_Sl_0",
+                        "value_src": "auto"
+                      },
+                      "TYPE": {
+                        "value": "INTERIOR",
+                        "value_src": "auto"
+                      }
+                    },
+                    "vlnv": "xilinx.com:interface:lmb_rtl:1.0",
+                    "mode": "MirroredMaster",
+                    "bridges": [
+                      "LMB_Sl_0"
+                    ]
+                  }
+                }
+              },
+              "ilmb_v10": {
+                "vlnv": "xilinx.com:ip:lmb_v10:3.0",
+                "ip_revision": "16",
+                "xci_name": "softCPU_ilmb_v10_0",
+                "xci_path": "ip\\softCPU_ilmb_v10_0\\softCPU_ilmb_v10_0.xci",
+                "inst_hier_path": "softCPU_block/microblaze_riscv_0_local_memory/ilmb_v10",
+                "has_run_ip_tcl": "true",
+                "interface_ports": {
+                  "LMB_Sl_0": {
+                    "bd_attributes": {
+                      "TYPE": {
+                        "value": "INTERIOR",
+                        "value_src": "auto"
+                      }
+                    }
+                  },
+                  "LMB_M": {
+                    "bd_attributes": {
+                      "BRIDGES": {
+                        "value": "LMB_Sl_0",
+                        "value_src": "auto"
+                      },
+                      "TYPE": {
+                        "value": "INTERIOR",
+                        "value_src": "auto"
+                      }
+                    },
+                    "vlnv": "xilinx.com:interface:lmb_rtl:1.0",
+                    "mode": "MirroredMaster",
+                    "bridges": [
+                      "LMB_Sl_0"
+                    ]
+                  }
+                }
+              },
+              "dlmb_bram_if_cntlr": {
+                "vlnv": "xilinx.com:ip:lmb_bram_if_cntlr:4.0",
+                "ip_revision": "28",
+                "xci_name": "softCPU_dlmb_bram_if_cntlr_0",
+                "xci_path": "ip\\softCPU_dlmb_bram_if_cntlr_0\\softCPU_dlmb_bram_if_cntlr_0.xci",
+                "inst_hier_path": "softCPU_block/microblaze_riscv_0_local_memory/dlmb_bram_if_cntlr",
+                "has_run_ip_tcl": "true",
+                "parameters": {
+                  "C_ECC": {
+                    "value": "0"
+                  }
+                },
+                "interface_ports": {
+                  "SLMB": {
+                    "bd_attributes": {
+                      "FUNCTION": {
+                        "value": "BRAM_CTRL",
+                        "value_src": "default"
+                      }
+                    }
+                  }
+                },
+                "hdl_attributes": {
+                  "BMM_INFO_ADDRESS_SPACE": {
+                    "value": "byte  0x00000000 32 > softCPU softCPU_block/microblaze_riscv_0_local_memory/lmb_bram",
+                    "value_src": "default"
+                  },
+                  "KEEP_HIERARCHY": {
+                    "value": "yes",
+                    "value_src": "default"
+                  }
+                }
+              },
+              "ilmb_bram_if_cntlr": {
+                "vlnv": "xilinx.com:ip:lmb_bram_if_cntlr:4.0",
+                "ip_revision": "28",
+                "xci_name": "softCPU_ilmb_bram_if_cntlr_0",
+                "xci_path": "ip\\softCPU_ilmb_bram_if_cntlr_0\\softCPU_ilmb_bram_if_cntlr_0.xci",
+                "inst_hier_path": "softCPU_block/microblaze_riscv_0_local_memory/ilmb_bram_if_cntlr",
+                "has_run_ip_tcl": "true",
+                "parameters": {
+                  "C_ECC": {
+                    "value": "0"
+                  }
+                },
+                "interface_ports": {
+                  "SLMB": {
+                    "bd_attributes": {
+                      "FUNCTION": {
+                        "value": "BRAM_CTRL",
+                        "value_src": "default"
+                      }
+                    }
+                  }
+                }
+              },
+              "lmb_bram": {
+                "vlnv": "xilinx.com:ip:blk_mem_gen:8.4",
+                "ip_revision": "13",
+                "xci_name": "softCPU_lmb_bram_0",
+                "xci_path": "ip\\softCPU_lmb_bram_0\\softCPU_lmb_bram_0.xci",
+                "inst_hier_path": "softCPU_block/microblaze_riscv_0_local_memory/lmb_bram",
+                "has_run_ip_tcl": "true",
+                "parameters": {
+                  "Memory_Type": {
+                    "value": "True_Dual_Port_RAM"
+                  },
+                  "use_bram_block": {
+                    "value": "BRAM_Controller"
+                  }
+                }
+              }
+            },
+            "interface_nets": {
+              "microblaze_riscv_0_dlmb": {
+                "interface_ports": [
+                  "dlmb_v10/LMB_M",
+                  "DLMB"
+                ]
+              },
+              "microblaze_riscv_0_dlmb_bus": {
+                "interface_ports": [
+                  "dlmb_v10/LMB_Sl_0",
+                  "dlmb_bram_if_cntlr/SLMB"
+                ]
+              },
+              "microblaze_riscv_0_dlmb_cntlr": {
+                "interface_ports": [
+                  "dlmb_bram_if_cntlr/BRAM_PORT",
+                  "lmb_bram/BRAM_PORTA"
+                ]
+              },
+              "microblaze_riscv_0_ilmb": {
+                "interface_ports": [
+                  "ilmb_v10/LMB_M",
+                  "ILMB"
+                ]
+              },
+              "microblaze_riscv_0_ilmb_bus": {
+                "interface_ports": [
+                  "ilmb_v10/LMB_Sl_0",
+                  "ilmb_bram_if_cntlr/SLMB"
+                ]
+              },
+              "microblaze_riscv_0_ilmb_cntlr": {
+                "interface_ports": [
+                  "ilmb_bram_if_cntlr/BRAM_PORT",
+                  "lmb_bram/BRAM_PORTB"
+                ]
+              }
+            },
+            "nets": {
+              "CLK100MHZ_1": {
+                "ports": [
+                  "CLK100MHZ",
+                  "dlmb_v10/LMB_Clk",
+                  "dlmb_bram_if_cntlr/LMB_Clk",
+                  "ilmb_v10/LMB_Clk",
+                  "ilmb_bram_if_cntlr/LMB_Clk"
+                ]
+              },
+              "SYS_Rst_1": {
+                "ports": [
+                  "SYS_Rst",
+                  "dlmb_v10/SYS_Rst",
+                  "dlmb_bram_if_cntlr/LMB_Rst",
+                  "ilmb_v10/SYS_Rst",
+                  "ilmb_bram_if_cntlr/LMB_Rst"
+                ]
+              }
+            }
+          }
+        },
+        "interface_nets": {
+          "Conn3": {
+            "interface_ports": [
+              "axi_smc/M00_AXI",
+              "M00_AXI"
+            ]
+          },
+          "mdm_1_MBDEBUG_0": {
+            "interface_ports": [
+              "mdm_1/MBDEBUG_0",
+              "microblaze_riscv_0/DEBUG"
+            ]
+          },
+          "microblaze_riscv_0_DLMB": {
+            "interface_ports": [
+              "microblaze_riscv_0/DLMB",
+              "microblaze_riscv_0_local_memory/DLMB"
+            ]
+          },
+          "microblaze_riscv_0_ILMB": {
+            "interface_ports": [
+              "microblaze_riscv_0/ILMB",
+              "microblaze_riscv_0_local_memory/ILMB"
+            ]
+          },
+          "microblaze_riscv_0_M_AXI_DP": {
+            "interface_ports": [
+              "microblaze_riscv_0/M_AXI_DP",
+              "axi_smc/S00_AXI"
+            ]
+          }
+        },
+        "nets": {
+          "CLK100MHZ_1": {
+            "ports": [
+              "CLK100MHZ",
+              "clk_wiz_0/clk_in1"
+            ]
+          },
+          "clk_wiz_0_clk_out1": {
+            "ports": [
+              "clk_wiz_0/clk_out1",
+              "clk_out1",
+              "rst_CLK100MHZ_100M/slowest_sync_clk",
+              "microblaze_riscv_0/Clk",
+              "axi_smc/aclk",
+              "microblaze_riscv_0_local_memory/CLK100MHZ"
+            ]
+          },
+          "mdm_1_debug_sys_rst": {
+            "ports": [
+              "mdm_1/Debug_SYS_Rst",
+              "rst_CLK100MHZ_100M/mb_debug_sys_rst"
+            ]
+          },
+          "reset_1": {
+            "ports": [
+              "reset",
+              "reset_inv_0/Op1",
+              "rst_CLK100MHZ_100M/ext_reset_in"
+            ]
+          },
+          "reset_inv_0_Res": {
+            "ports": [
+              "reset_inv_0/Res",
+              "clk_wiz_0/reset"
+            ]
+          },
+          "rst_CLK100MHZ_100M_bus_struct_reset": {
+            "ports": [
+              "rst_CLK100MHZ_100M/bus_struct_reset",
+              "microblaze_riscv_0_local_memory/SYS_Rst"
+            ]
+          },
+          "rst_CLK100MHZ_100M_mb_reset": {
+            "ports": [
+              "rst_CLK100MHZ_100M/mb_reset",
+              "microblaze_riscv_0/Reset"
+            ]
+          },
+          "rst_CLK100MHZ_100M_peripheral_aresetn": {
+            "ports": [
+              "rst_CLK100MHZ_100M/peripheral_aresetn",
+              "peripheral_aresetn",
+              "axi_smc/aresetn"
+            ]
+          }
+        }
+      },
+      "XADC_controller_block": {
+        "vlnv": "xilinx.com:module_ref:XADC_controller:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_XADC_controller_0_0",
+        "xci_path": "ip\\softCPU_XADC_controller_0_0\\softCPU_XADC_controller_0_0.xci",
+        "inst_hier_path": "XADC_controller_block",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "XADC_controller",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "temp": {
+            "direction": "O",
+            "left": "11",
+            "right": "0"
+          },
+          "adc4": {
+            "direction": "O",
+            "left": "11",
+            "right": "0"
+          },
+          "adc5": {
+            "direction": "O",
+            "left": "11",
+            "right": "0"
+          },
+          "adc6": {
+            "direction": "O",
+            "left": "11",
+            "right": "0"
+          },
+          "adc7": {
+            "direction": "O",
+            "left": "11",
+            "right": "0"
+          },
+          "data_ready": {
+            "direction": "O"
+          },
+          "t_valid": {
+            "direction": "O"
+          },
+          "clk_ticks_per_seq": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "vp_in": {
+            "direction": "I"
+          },
+          "vn_in": {
+            "direction": "I"
+          },
+          "vaux4_p": {
+            "direction": "I"
+          },
+          "vaux4_n": {
+            "direction": "I"
+          },
+          "vaux5_p": {
+            "direction": "I"
+          },
+          "vaux5_n": {
+            "direction": "I"
+          },
+          "vaux6_p": {
+            "direction": "I"
+          },
+          "vaux6_n": {
+            "direction": "I"
+          },
+          "vaux7_p": {
+            "direction": "I"
+          },
+          "vaux7_n": {
+            "direction": "I"
+          }
+        }
+      },
+      "DEBUG_binaryOnLeds_0": {
+        "vlnv": "xilinx.com:module_ref:DEBUG_binaryOnLeds:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_DEBUG_binaryOnLeds_0_0",
+        "xci_path": "ip\\softCPU_DEBUG_binaryOnLeds_0_0\\softCPU_DEBUG_binaryOnLeds_0_0.xci",
+        "inst_hier_path": "DEBUG_binaryOnLeds_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "DEBUG_binaryOnLeds",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "sw": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "ADC4": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "ADC5": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "ADC6": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "ADC7": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "TEMP": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "i_FIRST_4_BITS": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "out_LEDS": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          }
+        }
+      },
+      "RiseDetection": {
+        "vlnv": "xilinx.com:module_ref:RiseDetection:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_RiseDetection_0_0",
+        "xci_path": "ip\\softCPU_RiseDetection_0_0\\softCPU_RiseDetection_0_0.xci",
+        "inst_hier_path": "RiseDetection",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "RiseDetection",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "in_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "in_rst",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "in_en": {
+            "direction": "I"
+          },
+          "in_rst": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH"
+              }
+            }
+          },
+          "in_flag_input_ready": {
+            "direction": "I"
+          },
+          "in_cur_data": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "in_past_data": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "out_rise_sol": {
+            "direction": "O",
+            "left": "25",
+            "right": "0"
+          },
+          "out_rise_pulse": {
+            "direction": "O"
+          },
+          "out_EOD": {
+            "direction": "O"
+          }
+        }
+      },
+      "MovingSum_for_Detection": {
+        "vlnv": "xilinx.com:module_ref:MovingSum:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_MovingSum_0_0",
+        "xci_path": "ip\\softCPU_MovingSum_0_0\\softCPU_MovingSum_0_0.xci",
+        "inst_hier_path": "MovingSum_for_Detection",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "MovingSum",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "in_en": {
+            "direction": "I"
+          },
+          "in_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "in_rst",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "in_new_data_flag": {
+            "direction": "I"
+          },
+          "in_rst": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH"
+              }
+            }
+          },
+          "out_calc_done": {
+            "direction": "O"
+          },
+          "in_data_to_add": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "in_data_to_subt": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "out_cur_sum": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "out_prev_sum": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          }
+        }
+      },
+      "FIFO_of_XADC_samples": {
+        "vlnv": "xilinx.com:module_ref:FIFO_delay:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_FIFO_delay_0_0",
+        "xci_path": "ip\\softCPU_FIFO_delay_0_0\\softCPU_FIFO_delay_0_0.xci",
+        "inst_hier_path": "FIFO_of_XADC_samples",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "DATA_BIT_WIDTH": {
+            "value": "12"
+          }
+        },
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "FIFO_delay",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I"
+          },
+          "en": {
+            "direction": "I"
+          },
+          "in_data": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "out_data": {
+            "direction": "O",
+            "left": "11",
+            "right": "0"
+          }
+        }
+      },
+      "DEBUG_PWM_fade_0": {
+        "vlnv": "xilinx.com:module_ref:DEBUG_PWM_fade:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_DEBUG_PWM_fade_0_0",
+        "xci_path": "ip\\softCPU_DEBUG_PWM_fade_0_0\\softCPU_DEBUG_PWM_fade_0_0.xci",
+        "inst_hier_path": "DEBUG_PWM_fade_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "DEBUG_PWM_fade",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "en_pulse": {
+            "direction": "I"
+          },
+          "out_PWM": {
+            "direction": "O"
+          }
+        }
+      },
+      "DiodeReadingsFusion_0": {
+        "vlnv": "xilinx.com:module_ref:DiodeReadingsFusion:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_DiodeReadingsFusion_0_0",
+        "xci_path": "ip\\softCPU_DiodeReadingsFusion_0_0\\softCPU_DiodeReadingsFusion_0_0.xci",
+        "inst_hier_path": "DiodeReadingsFusion_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "DiodeReadingsFusion",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "i_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "i_rst",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "i_rst": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH"
+              }
+            }
+          },
+          "i_read_valid": {
+            "direction": "I"
+          },
+          "i_ADC1": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "i_ADC2": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "i_ADC3": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "o_FusedReadings": {
+            "direction": "O",
+            "left": "11",
+            "right": "0"
+          },
+          "o_data_valid_pulse": {
+            "direction": "O"
+          },
+          "o_ADC_ERROR": {
+            "direction": "O"
+          }
+        }
+      },
+      "ADC_averaging_0": {
+        "vlnv": "xilinx.com:module_ref:ADC_averaging:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_ADC_averaging_0_0",
+        "xci_path": "ip\\softCPU_ADC_averaging_0_0\\softCPU_ADC_averaging_0_0.xci",
+        "inst_hier_path": "ADC_averaging_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "ADC_averaging",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "i_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "i_rst",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "i_rst": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH"
+              }
+            }
+          },
+          "i_data_valid_pulse": {
+            "direction": "I"
+          },
+          "i_data": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "o_data": {
+            "direction": "O",
+            "left": "11",
+            "right": "0"
+          },
+          "o_data_valid_pulse": {
+            "direction": "O"
+          }
+        }
+      },
+      "MAIN_FSM_0": {
+        "vlnv": "xilinx.com:module_ref:MAIN_FSM:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_MAIN_FSM_0_1",
+        "xci_path": "ip\\softCPU_MAIN_FSM_0_1\\softCPU_MAIN_FSM_0_1.xci",
+        "inst_hier_path": "MAIN_FSM_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "MAIN_FSM",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "i_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "i_flareDetectPulse": {
+            "direction": "I"
+          },
+          "i_temp_data": {
+            "direction": "I",
+            "left": "11",
+            "right": "0"
+          },
+          "i_ADC_EOS": {
+            "direction": "I"
+          },
+          "en_flareDetect": {
+            "direction": "O"
+          },
+          "en_ADC": {
+            "direction": "O"
+          },
+          "en_flareFade": {
+            "direction": "O"
+          },
+          "rst_sub": {
+            "direction": "O"
+          },
+          "DEBUG_LEDS": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "cur_state": {
+            "direction": "O",
+            "left": "1",
+            "right": "0"
+          },
+          "CAN_TX_valid": {
+            "direction": "O"
+          },
+          "CAN_TX_data": {
+            "direction": "O",
+            "left": "63",
+            "right": "0"
+          },
+          "CAN_TX_data_len": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "CAN_TX_ID": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          },
+          "CAN_RST": {
+            "type": "rst",
+            "direction": "O",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH"
+              }
+            }
+          },
+          "CAN_RX_new": {
+            "direction": "I"
+          },
+          "CAN_RX_data": {
+            "direction": "I",
+            "left": "63",
+            "right": "0"
+          },
+          "CAN_RX_data_len": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "CAN_RX_ID": {
+            "direction": "I",
+            "left": "10",
+            "right": "0"
+          },
+          "CAN_module_ready": {
+            "direction": "I"
+          },
+          "CAN_ERROR": {
+            "direction": "I"
+          }
+        }
+      },
+      "CAN_wrapper_0": {
+        "vlnv": "xilinx.com:module_ref:CAN_wrapper:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_CAN_wrapper_0_0",
+        "xci_path": "ip\\softCPU_CAN_wrapper_0_0\\softCPU_CAN_wrapper_0_0.xci",
+        "inst_hier_path": "CAN_wrapper_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "CAN_wrapper",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "i_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "i_rst_CAN": {
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH",
+                "value_src": "user_prop"
+              }
+            }
+          },
+          "i_TX_valid": {
+            "direction": "I"
+          },
+          "i_TX_data_len": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "i_ID": {
+            "direction": "I",
+            "left": "10",
+            "right": "0"
+          },
+          "i_data_TX": {
+            "direction": "I",
+            "left": "63",
+            "right": "0"
+          },
+          "o_ID": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          },
+          "o_RX_data_len": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "o_data_RX": {
+            "direction": "O",
+            "left": "63",
+            "right": "0"
+          },
+          "o_new_RX": {
+            "direction": "O"
+          },
+          "o_ack": {
+            "direction": "O"
+          },
+          "i_CAN_RX": {
+            "direction": "I"
+          },
+          "o_CAN_TX": {
+            "direction": "O"
+          },
+          "o_module_ready": {
+            "direction": "O"
+          },
+          "CAN_ERROR": {
+            "direction": "O"
+          }
+        }
+      },
+      "CAN_InternalQueue_0": {
+        "vlnv": "xilinx.com:module_ref:CAN_InternalQueue:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_CAN_InternalQueue_0_0",
+        "xci_path": "ip\\softCPU_CAN_InternalQueue_0_0\\softCPU_CAN_InternalQueue_0_0.xci",
+        "inst_hier_path": "CAN_InternalQueue_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "CAN_InternalQueue",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "i_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "i_rst",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "i_rst": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH"
+              }
+            }
+          },
+          "i_newTX": {
+            "direction": "I"
+          },
+          "Q_ERROR": {
+            "direction": "O"
+          },
+          "i_CAN_readyForTX": {
+            "direction": "I"
+          },
+          "o_CAN_TX_valid": {
+            "direction": "O"
+          },
+          "i_new_TX_data": {
+            "direction": "I",
+            "left": "63",
+            "right": "0"
+          },
+          "i_new_TX_len": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "i_new_TX_ID": {
+            "direction": "I",
+            "left": "10",
+            "right": "0"
+          },
+          "o_CAN_TX_data": {
+            "direction": "O",
+            "left": "63",
+            "right": "0"
+          },
+          "o_CAN_TX_len": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "o_CAN_TX_ID": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          }
+        }
+      },
+      "DEBUG_RGB_FSM_0": {
+        "vlnv": "xilinx.com:module_ref:DEBUG_RGB_FSM:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_DEBUG_RGB_FSM_0_0",
+        "xci_path": "ip\\softCPU_DEBUG_RGB_FSM_0_0\\softCPU_DEBUG_RGB_FSM_0_0.xci",
+        "inst_hier_path": "DEBUG_RGB_FSM_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "DEBUG_RGB_FSM",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "i_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "FSM_state": {
+            "direction": "I",
+            "left": "1",
+            "right": "0"
+          },
+          "o_rgb_r": {
+            "direction": "O"
+          },
+          "o_rgb_b": {
+            "direction": "O"
+          },
+          "o_rgb_g": {
+            "direction": "O"
+          }
+        }
+      },
+      "DEBUG_RGB_CAN_0": {
+        "vlnv": "xilinx.com:module_ref:DEBUG_RGB_CAN:1.0",
+        "ip_revision": "1",
+        "xci_name": "softCPU_DEBUG_RGB_CAN_0_0",
+        "xci_path": "ip\\softCPU_DEBUG_RGB_CAN_0_0\\softCPU_DEBUG_RGB_CAN_0_0.xci",
+        "inst_hier_path": "DEBUG_RGB_CAN_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "DEBUG_RGB_CAN",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "i_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "softCPU_CLK100MHZ",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "i_CAN_ERROR": {
+            "direction": "I"
+          },
+          "i_CAN_MODULE_READY": {
+            "direction": "I"
+          },
+          "o_rgb_r": {
+            "direction": "O"
+          },
+          "o_rgb_b": {
+            "direction": "O"
+          },
+          "o_rgb_g": {
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "interface_nets": {
+      "axi_uartlite_0_UART": {
+        "interface_ports": [
+          "usb_uart",
+          "axi_uartlite_0/UART"
+        ]
+      },
+      "softCPU_block_M00_AXI": {
+        "interface_ports": [
+          "axi_uartlite_0/S_AXI",
+          "softCPU_block/M00_AXI"
+        ]
+      }
+    },
+    "nets": {
+      "ADC_averaging_0_o_data": {
+        "ports": [
+          "ADC_averaging_0/o_data",
+          "MovingSum_for_Detection/in_data_to_add",
+          "FIFO_of_XADC_samples/in_data"
+        ]
+      },
+      "ADC_averaging_0_o_data_valid_pulse": {
+        "ports": [
+          "ADC_averaging_0/o_data_valid_pulse",
+          "MovingSum_for_Detection/in_new_data_flag",
+          "FIFO_of_XADC_samples/clk"
+        ]
+      },
+      "CAN_InternalQueue_0_o_CAN_TX_ID": {
+        "ports": [
+          "CAN_InternalQueue_0/o_CAN_TX_ID",
+          "CAN_wrapper_0/i_ID"
+        ]
+      },
+      "CAN_InternalQueue_0_o_CAN_TX_data": {
+        "ports": [
+          "CAN_InternalQueue_0/o_CAN_TX_data",
+          "CAN_wrapper_0/i_data_TX"
+        ]
+      },
+      "CAN_InternalQueue_0_o_CAN_TX_len": {
+        "ports": [
+          "CAN_InternalQueue_0/o_CAN_TX_len",
+          "CAN_wrapper_0/i_TX_data_len"
+        ]
+      },
+      "CAN_InternalQueue_0_o_CAN_TX_valid": {
+        "ports": [
+          "CAN_InternalQueue_0/o_CAN_TX_valid",
+          "CAN_wrapper_0/i_TX_valid"
+        ]
+      },
+      "CAN_wrapper_0_CAN_ERROR": {
+        "ports": [
+          "CAN_wrapper_0/CAN_ERROR",
+          "DEBUG_RGB_CAN_0/i_CAN_ERROR",
+          "MAIN_FSM_0/CAN_ERROR"
+        ]
+      },
+      "CAN_wrapper_0_o_CAN_TX": {
+        "ports": [
+          "CAN_wrapper_0/o_CAN_TX",
+          "ck_io1"
+        ]
+      },
+      "CAN_wrapper_0_o_ID": {
+        "ports": [
+          "CAN_wrapper_0/o_ID",
+          "MAIN_FSM_0/CAN_RX_ID"
+        ]
+      },
+      "CAN_wrapper_0_o_RX_data_len": {
+        "ports": [
+          "CAN_wrapper_0/o_RX_data_len",
+          "MAIN_FSM_0/CAN_RX_data_len"
+        ]
+      },
+      "CAN_wrapper_0_o_data_RX": {
+        "ports": [
+          "CAN_wrapper_0/o_data_RX",
+          "MAIN_FSM_0/CAN_RX_data"
+        ]
+      },
+      "CAN_wrapper_0_o_module_ready": {
+        "ports": [
+          "CAN_wrapper_0/o_module_ready",
+          "CAN_InternalQueue_0/i_CAN_readyForTX",
+          "DEBUG_RGB_CAN_0/i_CAN_MODULE_READY",
+          "MAIN_FSM_0/CAN_module_ready"
+        ]
+      },
+      "CAN_wrapper_0_o_new_RX": {
+        "ports": [
+          "CAN_wrapper_0/o_new_RX",
+          "MAIN_FSM_0/CAN_RX_new"
+        ]
+      },
+      "CLK100MHZ_1": {
+        "ports": [
+          "CLK100MHZ",
+          "softCPU_block/CLK100MHZ",
+          "MovingSum_for_Detection/in_clk",
+          "RiseDetection/in_clk",
+          "XADC_controller_block/clk",
+          "ADC_averaging_0/i_clk",
+          "DiodeReadingsFusion_0/i_clk",
+          "DEBUG_PWM_fade_0/clk",
+          "DEBUG_binaryOnLeds_0/clk",
+          "CAN_InternalQueue_0/i_clk",
+          "CAN_wrapper_0/i_clk",
+          "DEBUG_RGB_CAN_0/i_clk",
+          "DEBUG_RGB_FSM_0/i_clk",
+          "MAIN_FSM_0/i_clk"
+        ]
+      },
+      "DEBUG_PWM_fade_0_out_PWM": {
+        "ports": [
+          "DEBUG_PWM_fade_0/out_PWM",
+          "led0_b"
+        ]
+      },
+      "DEBUG_RGB_CAN_0_o_rgb_b": {
+        "ports": [
+          "DEBUG_RGB_CAN_0/o_rgb_b",
+          "led3_b"
+        ]
+      },
+      "DEBUG_RGB_CAN_0_o_rgb_g": {
+        "ports": [
+          "DEBUG_RGB_CAN_0/o_rgb_g",
+          "led3_g"
+        ]
+      },
+      "DEBUG_RGB_CAN_0_o_rgb_r": {
+        "ports": [
+          "DEBUG_RGB_CAN_0/o_rgb_r",
+          "led3_r"
+        ]
+      },
+      "DEBUG_RGB_FSM_0_o_rgb_b": {
+        "ports": [
+          "DEBUG_RGB_FSM_0/o_rgb_b",
+          "led2_b"
+        ]
+      },
+      "DEBUG_RGB_FSM_0_o_rgb_g": {
+        "ports": [
+          "DEBUG_RGB_FSM_0/o_rgb_g",
+          "led2_g"
+        ]
+      },
+      "DEBUG_RGB_FSM_0_o_rgb_r": {
+        "ports": [
+          "DEBUG_RGB_FSM_0/o_rgb_r",
+          "led2_r"
+        ]
+      },
+      "DEBUG_binaryOnLeds_0_out_LEDS": {
+        "ports": [
+          "DEBUG_binaryOnLeds_0/out_LEDS",
+          "led"
+        ]
+      },
+      "DiodeReadingsFusion_0_o_FusedReadings": {
+        "ports": [
+          "DiodeReadingsFusion_0/o_FusedReadings",
+          "ADC_averaging_0/i_data"
+        ]
+      },
+      "DiodeReadingsFusion_0_o_data_valid_pulse": {
+        "ports": [
+          "DiodeReadingsFusion_0/o_data_valid_pulse",
+          "ADC_averaging_0/i_data_valid_pulse"
+        ]
+      },
+      "FIFO_delay_0_out_data": {
+        "ports": [
+          "FIFO_of_XADC_samples/out_data",
+          "MovingSum_for_Detection/in_data_to_subt"
+        ]
+      },
+      "MAIN_FSM_0_CAN_RST": {
+        "ports": [
+          "MAIN_FSM_0/CAN_RST",
+          "CAN_InternalQueue_0/i_rst",
+          "CAN_wrapper_0/i_rst_CAN"
+        ]
+      },
+      "MAIN_FSM_0_CAN_TX_ID": {
+        "ports": [
+          "MAIN_FSM_0/CAN_TX_ID",
+          "CAN_InternalQueue_0/i_new_TX_ID"
+        ]
+      },
+      "MAIN_FSM_0_CAN_TX_data": {
+        "ports": [
+          "MAIN_FSM_0/CAN_TX_data",
+          "CAN_InternalQueue_0/i_new_TX_data"
+        ]
+      },
+      "MAIN_FSM_0_CAN_TX_data_len": {
+        "ports": [
+          "MAIN_FSM_0/CAN_TX_data_len",
+          "CAN_InternalQueue_0/i_new_TX_len"
+        ]
+      },
+      "MAIN_FSM_0_CAN_TX_valid": {
+        "ports": [
+          "MAIN_FSM_0/CAN_TX_valid",
+          "CAN_InternalQueue_0/i_newTX"
+        ]
+      },
+      "MAIN_FSM_0_DEBUG_LEDS": {
+        "ports": [
+          "MAIN_FSM_0/DEBUG_LEDS",
+          "DEBUG_binaryOnLeds_0/i_FIRST_4_BITS"
+        ]
+      },
+      "MAIN_FSM_0_cur_state": {
+        "ports": [
+          "MAIN_FSM_0/cur_state",
+          "DEBUG_RGB_FSM_0/FSM_state"
+        ]
+      },
+      "MAIN_FSM_0_en_ADC": {
+        "ports": [
+          "MAIN_FSM_0/en_ADC",
+          "FIFO_of_XADC_samples/en"
+        ]
+      },
+      "MAIN_FSM_0_en_flareDetect": {
+        "ports": [
+          "MAIN_FSM_0/en_flareDetect",
+          "MovingSum_for_Detection/in_en",
+          "RiseDetection/in_en"
+        ]
+      },
+      "MAIN_FSM_0_rst_sub": {
+        "ports": [
+          "MAIN_FSM_0/rst_sub",
+          "DiodeReadingsFusion_0/i_rst",
+          "ADC_averaging_0/i_rst",
+          "MovingSum_for_Detection/in_rst",
+          "RiseDetection/in_rst"
+        ]
+      },
+      "MovingSum_0_out_calc_done": {
+        "ports": [
+          "MovingSum_for_Detection/out_calc_done",
+          "RiseDetection/in_flag_input_ready"
+        ]
+      },
+      "MovingSum_0_out_cur_sum": {
+        "ports": [
+          "MovingSum_for_Detection/out_cur_sum",
+          "RiseDetection/in_cur_data"
+        ]
+      },
+      "MovingSum_0_out_prev_sum": {
+        "ports": [
+          "MovingSum_for_Detection/out_prev_sum",
+          "RiseDetection/in_past_data"
+        ]
+      },
+      "RiseDetection_0_out_rise_pulse": {
+        "ports": [
+          "RiseDetection/out_rise_pulse",
+          "DEBUG_PWM_fade_0/en_pulse",
+          "MAIN_FSM_0/i_flareDetectPulse"
+        ]
+      },
+      "XADC_controller_0_temp": {
+        "ports": [
+          "XADC_controller_block/temp",
+          "DEBUG_binaryOnLeds_0/TEMP",
+          "MAIN_FSM_0/i_temp_data"
+        ]
+      },
+      "XADC_controller_block_adc4": {
+        "ports": [
+          "XADC_controller_block/adc4",
+          "DiodeReadingsFusion_0/i_ADC1",
+          "DEBUG_binaryOnLeds_0/ADC4"
+        ]
+      },
+      "XADC_controller_block_adc5": {
+        "ports": [
+          "XADC_controller_block/adc5",
+          "DiodeReadingsFusion_0/i_ADC2",
+          "DEBUG_binaryOnLeds_0/ADC5"
+        ]
+      },
+      "XADC_controller_block_adc6": {
+        "ports": [
+          "XADC_controller_block/adc6",
+          "DiodeReadingsFusion_0/i_ADC3",
+          "DEBUG_binaryOnLeds_0/ADC6"
+        ]
+      },
+      "XADC_controller_block_adc7": {
+        "ports": [
+          "XADC_controller_block/adc7",
+          "DEBUG_binaryOnLeds_0/ADC7"
+        ]
+      },
+      "XADC_controller_block_data_ready": {
+        "ports": [
+          "XADC_controller_block/data_ready",
+          "DiodeReadingsFusion_0/i_read_valid",
+          "MAIN_FSM_0/i_ADC_EOS"
+        ]
+      },
+      "ck_io0_1": {
+        "ports": [
+          "ck_io0",
+          "CAN_wrapper_0/i_CAN_RX"
+        ]
+      },
+      "clk_wiz_0_clk_out1": {
+        "ports": [
+          "softCPU_block/clk_out1",
+          "axi_uartlite_0/s_axi_aclk"
+        ]
+      },
+      "en_sub": {
+        "hdl_attributes": {
+          "DEBUG": {
+            "value": "true"
+          },
+          "MARK_DEBUG": {
+            "value": "true"
+          }
+        }
+      },
+      "reset_1": {
+        "ports": [
+          "reset",
+          "softCPU_block/reset"
+        ]
+      },
+      "rst_CLK100MHZ_100M_peripheral_aresetn": {
+        "ports": [
+          "softCPU_block/peripheral_aresetn",
+          "axi_uartlite_0/s_axi_aresetn"
+        ]
+      },
+      "sw_1": {
+        "ports": [
+          "sw",
+          "DEBUG_binaryOnLeds_0/sw"
+        ]
+      },
+      "vaux4_n_0_1": {
+        "ports": [
+          "vaux4_n",
+          "XADC_controller_block/vaux4_n"
+        ]
+      },
+      "vaux4_p_0_1": {
+        "ports": [
+          "vaux4_p",
+          "XADC_controller_block/vaux4_p"
+        ]
+      },
+      "vaux5_n_0_1": {
+        "ports": [
+          "vaux5_n",
+          "XADC_controller_block/vaux5_n"
+        ]
+      },
+      "vaux5_p_0_1": {
+        "ports": [
+          "vaux5_p",
+          "XADC_controller_block/vaux5_p"
+        ]
+      },
+      "vaux6_n_0_1": {
+        "ports": [
+          "vaux6_n",
+          "XADC_controller_block/vaux6_n"
+        ]
+      },
+      "vaux6_p_0_1": {
+        "ports": [
+          "vaux6_p",
+          "XADC_controller_block/vaux6_p"
+        ]
+      },
+      "vaux7_n_0_1": {
+        "ports": [
+          "vaux7_n",
+          "XADC_controller_block/vaux7_n"
+        ]
+      },
+      "vaux7_p_0_1": {
+        "ports": [
+          "vaux7_p",
+          "XADC_controller_block/vaux7_p"
+        ]
+      },
+      "vn_in_0_1": {
+        "ports": [
+          "vn_in",
+          "XADC_controller_block/vn_in"
+        ]
+      },
+      "vp_in_0_1": {
+        "ports": [
+          "vp_in",
+          "XADC_controller_block/vp_in"
+        ]
+      }
+    },
+    "addressing": {
+      "/softCPU_block/microblaze_riscv_0": {
+        "address_spaces": {
+          "Data": {
+            "segments": {
+              "SEG_axi_uartlite_0_Reg": {
+                "address_block": "/axi_uartlite_0/S_AXI/Reg",
+                "offset": "0x40600000",
+                "range": "64K"
+              },
+              "SEG_dlmb_bram_if_cntlr_Mem": {
+                "address_block": "/softCPU_block/microblaze_riscv_0_local_memory/dlmb_bram_if_cntlr/SLMB/Mem",
+                "offset": "0x00000000",
+                "range": "8K",
+                "offset_high_param": "C_HIGHADDR"
+              }
+            }
+          },
+          "Instruction": {
+            "segments": {
+              "SEG_ilmb_bram_if_cntlr_Mem": {
+                "address_block": "/softCPU_block/microblaze_riscv_0_local_memory/ilmb_bram_if_cntlr/SLMB/Mem",
+                "offset": "0x00000000",
+                "range": "8K",
+                "offset_high_param": "C_HIGHADDR"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

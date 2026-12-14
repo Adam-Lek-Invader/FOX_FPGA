@@ -1,0 +1,413 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The target system is: Generic -  - microblaze_riscv
+      The host system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin/riscv64-unknown-elf-gcc.exe 
+      Build flags: -march=rv32imc_zicsr_zifencei;-mabi=ilp32;-DSDT;-MMD;-MP;-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec;-IG:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a-CMakeCCompilerId.d"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification could not be found in:
+        G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/4.0.1/CompilerIdC/a-CMakeCCompilerId.d
+      
+      The C compiler identification is GNU, found in:
+        G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/4.0.1/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin/riscv64-unknown-elf-g++.exe 
+      Build flags: -march=rv32imc_zicsr_zifencei;-mabi=ilp32;-DSDT;-MMD;-MP;-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec;-IG:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a-CMakeCXXCompilerId.d"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification could not be found in:
+        G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/4.0.1/CompilerIdCXX/a-CMakeCXXCompilerId.d
+      
+      The CXX compiler identification is GNU, found in:
+        G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/4.0.1/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/CMakeScratch/TryCompile-wrnj6v"
+      binary: "G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/CMakeScratch/TryCompile-wrnj6v"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "  -march=rv32imc_zicsr_zifencei -mabi=ilp32 -DSDT  -MMD -MP  -specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec -IG:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_LIBRARY_PATH: "G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/lib"
+      CMAKE_MODULE_PATH: "G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/CMakeScratch/TryCompile-wrnj6v'
+        
+        Run Build Command(s): G:/PROGRAMY/Vivado/2026.1/Vitis/bin/ninja.exe -v cmTC_b5b49
+        [1/2] G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\riscv64-unknown-elf-gcc.exe   -march=rv32imc_zicsr_zifencei -mabi=ilp32 -DSDT  -MMD -MP  -specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec -IG:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include    -v -o CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj -c G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        Reading specs from G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec
+        COLLECT_GCC=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\x86_64-w64-mingw32\\usr\\bin\\riscv32-xilinx-elf\\riscv32-xilinx-elf-gcc.exe
+        Target: riscv32-xilinx-elf
+        Configured with: ../../../../../../work-shared/gcc-13.4.0-r0/gcc-13.4.0/configure --build=x86_64-linux --host=x86_64-w64-mingw32 --target=riscv32-xilinx-elf --prefix=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr --exec_prefix=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr --bindir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf --sbindir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf --libexecdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/libexec/riscv32-xilinx-elf --datadir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share --sysconfdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/etc --sharedstatedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/com --localstatedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/var --libdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf --includedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/include --oldincludedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/include --infodir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share/info --mandir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/host --enable-clocale=generic --with-gnu-ld --enable-shared --enable-languages=c,c++,fortran --enable-threads=posix --enable-multilib --enable-c99 --enable-long-long --enable-libstdcxx-pch --program-prefix=riscv32-xilinx-elf- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/13.4.0 --with-build-time-tools=/host-native/usr/riscv32-xilinx-elf/bin --with-sysroot=/not/exist --with-build-sysroot=/host --with-plugin-ld=ld --enable-poison-system-directories --disable-static --disable-nls --enable-initfini-array --with-multilib-generator='rv32i-ilp32--a*zicsr*zifencei*zicbom;rv32ib-ilp32--a*zicsr*zifencei*zicbom;rv32ic-ilp32--a*zicsr*zifencei*zicbom;rv32icb-ilp32--a*zicsr*zifencei*zicbom;rv32im-ilp32--a*zicsr*zifencei*zicbom;rv32imb-ilp32--a*zicsr*zifencei*zicbom;rv32imc-ilp32--zicsr*zifencei*zicbom;rv32imcb-ilp32--a*zicsr*zifencei*zicbom;rv32imac-ilp32--b*zicbom;rv32imac_zicsr_zifencei-ilp32--b*zicbom;rv32imf_zicsr-ilp32f--b*a*zicsr*zifencei*zicbom;rv32imfc_zicsr-ilp32f--b*zifencei*zicbom;rv32imafc_zicsr-ilp32f--b*zifencei*zicbom;rv32imfdc_zicsr-ilp32d--b*a*zifencei*zicbom;rv64i-lp64--b*a*zicsr*zifencei*zicbom;rv64ic-lp64--b*a*zicsr*zifencei*zicbom;rv64im-lp64--b*a*zicsr*zifencei*zicbom;rv64imc-lp64--b*zicsr*zifencei*zicbom;rv64imac-lp64--b*zicsr*zifencei*zicbom;rv64imf_zicsr-lp64f-rv64imf-b*a*zifencei*zicbom;rv64imfc_zicsr-lp64f-rv64imfc-b*zifencei*zicbom;rv64imafc_zicsr-lp64f-rv64imafc-b*zifencei*zicbom;rv64imfdc_zicsr-lp64d-rv64imfdc-b*a*zifencei;rv64imafdcb_zicbom_zicsr_zifencei-lp64d--' --enable-multilib --disable-libstdcxx-pch --with-newlib --disable-threads --enable-plugins --with-gnu-as --disable-libitm --disable-tm-clone-registry --disable-nls --with-sysroot=/not/exist
+        Thread model: single
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.4.0 (GCC) 
+        COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_b5b49.dir/'
+         G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/cc1.exe -quiet -v -I G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include -imultilib rv32imc/ilp32 -iprefix G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/ -isysroot G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf -MMD CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.d -MP -MQ CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj -D SDT G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_b5b49.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o C:\\Users\\adamm\\AppData\\Local\\Temp\\ccQaa85e.s
+        GNU C17 (GCC) version 13.4.0 (riscv32-xilinx-elf)
+        	compiled by GNU C version 13.4.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../../riscv32-xilinx-elf/include"
+        ignoring duplicate directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include"
+        ignoring nonexistent directory "G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/lib/riscv32-xilinx-elf/13.4.0/include"
+        ignoring nonexistent directory "G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../include"
+        ignoring duplicate directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed"
+        ignoring nonexistent directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../../riscv32-xilinx-elf/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include
+         G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include
+         G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed
+         G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/include
+        End of search list.
+        Compiler executable checksum: 258bc473c5f12b83a0b6dad1eea80155
+        COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_b5b49.dir/'
+         G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/as.exe -v -I G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj C:\\Users\\adamm\\AppData\\Local\\Temp\\ccQaa85e.s
+        GNU assembler version 2.43.1 (riscv32-xilinx-elf) using BFD version (GNU Binutils) 2.43.1.20241111
+        COMPILER_PATH=G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/;G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/
+        LIBRARY_PATH=G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/rv32imc/ilp32/;G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/;G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/;G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/riscv32-xilinx-elf/13.4.0/;G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/
+        COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.'\x0d
+        [2/2] C:\\windows\\system32\\cmd.exe /C "cd . && G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\tps\\win64\\cmake-4.0.1\\bin\\cmake.exe -E rm -f libcmTC_b5b49.a && riscv64-unknown-elf-ar qc libcmTC_b5b49.a  CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj && G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\riscv64-unknown-elf-ranlib.exe libcmTC_b5b49.a && cd ."
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:191 (message)"
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include]
+          add: [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include]
+          add: [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed]
+          add: [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/include]
+        end of search list found
+        collapse include dir [G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include] ==> [G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include]
+        collapse include dir [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include] ==> [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include]
+        collapse include dir [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed] ==> [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed]
+        collapse include dir [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/include] ==> [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/riscv32-xilinx-elf/usr/include]
+        implicit include dirs: [G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include;G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include;G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed;G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/riscv32-xilinx-elf/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:227 (message)"
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/CMakeScratch/TryCompile-wrnj6v']
+        ignore line: []
+        ignore line: [Run Build Command(s): G:/PROGRAMY/Vivado/2026.1/Vitis/bin/ninja.exe -v cmTC_b5b49]
+        ignore line: [[1/2] G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\riscv64-unknown-elf-gcc.exe   -march=rv32imc_zicsr_zifencei -mabi=ilp32 -DSDT  -MMD -MP  -specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec -IG:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include    -v -o CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj -c G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [Reading specs from G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec]
+        ignore line: [COLLECT_GCC=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\x86_64-w64-mingw32\\usr\\bin\\riscv32-xilinx-elf\\riscv32-xilinx-elf-gcc.exe]
+        ignore line: [Target: riscv32-xilinx-elf]
+        ignore line: [Configured with: ../../../../../../work-shared/gcc-13.4.0-r0/gcc-13.4.0/configure --build=x86_64-linux --host=x86_64-w64-mingw32 --target=riscv32-xilinx-elf --prefix=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr --exec_prefix=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr --bindir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf --sbindir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf --libexecdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/libexec/riscv32-xilinx-elf --datadir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share --sysconfdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/etc --sharedstatedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/com --localstatedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/var --libdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf --includedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/include --oldincludedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/include --infodir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share/info --mandir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/host --enable-clocale=generic --with-gnu-ld --enable-shared --enable-languages=c,c++,fortran --enable-threads=posix --enable-multilib --enable-c99 --enable-long-long --enable-libstdcxx-pch --program-prefix=riscv32-xilinx-elf- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/13.4.0 --with-build-time-tools=/host-native/usr/riscv32-xilinx-elf/bin --with-sysroot=/not/exist --with-build-sysroot=/host --with-plugin-ld=ld --enable-poison-system-directories --disable-static --disable-nls --enable-initfini-array --with-multilib-generator='rv32i-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32ib-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32ic-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32icb-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32im-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32imb-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32imc-ilp32--zicsr*zifencei*zicbom]
+        ignore line: [rv32imcb-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32imac-ilp32--b*zicbom]
+        ignore line: [rv32imac_zicsr_zifencei-ilp32--b*zicbom]
+        ignore line: [rv32imf_zicsr-ilp32f--b*a*zicsr*zifencei*zicbom]
+        ignore line: [rv32imfc_zicsr-ilp32f--b*zifencei*zicbom]
+        ignore line: [rv32imafc_zicsr-ilp32f--b*zifencei*zicbom]
+        ignore line: [rv32imfdc_zicsr-ilp32d--b*a*zifencei*zicbom]
+        ignore line: [rv64i-lp64--b*a*zicsr*zifencei*zicbom]
+        ignore line: [rv64ic-lp64--b*a*zicsr*zifencei*zicbom]
+        ignore line: [rv64im-lp64--b*a*zicsr*zifencei*zicbom]
+        ignore line: [rv64imc-lp64--b*zicsr*zifencei*zicbom]
+        ignore line: [rv64imac-lp64--b*zicsr*zifencei*zicbom]
+        ignore line: [rv64imf_zicsr-lp64f-rv64imf-b*a*zifencei*zicbom]
+        ignore line: [rv64imfc_zicsr-lp64f-rv64imfc-b*zifencei*zicbom]
+        ignore line: [rv64imafc_zicsr-lp64f-rv64imafc-b*zifencei*zicbom]
+        ignore line: [rv64imfdc_zicsr-lp64d-rv64imfdc-b*a*zifencei]
+        ignore line: [rv64imafdcb_zicbom_zicsr_zifencei-lp64d--' --enable-multilib --disable-libstdcxx-pch --with-newlib --disable-threads --enable-plugins --with-gnu-as --disable-libitm --disable-tm-clone-registry --disable-nls --with-sysroot=/not/exist]
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.4.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_b5b49.dir/']
+        ignore line: [ G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/cc1.exe -quiet -v -I G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include -imultilib rv32imc/ilp32 -iprefix G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/ -isysroot G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf -MMD CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.d -MP -MQ CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj -D SDT G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_b5b49.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o C:\\Users\\adamm\\AppData\\Local\\Temp\\ccQaa85e.s]
+        ignore line: [GNU C17 (GCC) version 13.4.0 (riscv32-xilinx-elf)]
+        ignore line: [	compiled by GNU C version 13.4.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../../riscv32-xilinx-elf/include"]
+        ignore line: [ignoring duplicate directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include"]
+        ignore line: [ignoring nonexistent directory "G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/lib/riscv32-xilinx-elf/13.4.0/include"]
+        ignore line: [ignoring nonexistent directory "G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../include"]
+        ignore line: [ignoring duplicate directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../../riscv32-xilinx-elf/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include]
+        ignore line: [ G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include]
+        ignore line: [ G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed]
+        ignore line: [ G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 258bc473c5f12b83a0b6dad1eea80155]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_b5b49.dir/']
+        ignore line: [ G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/as.exe -v -I G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj C:\\Users\\adamm\\AppData\\Local\\Temp\\ccQaa85e.s]
+        ignore line: [GNU assembler version 2.43.1 (riscv32-xilinx-elf) using BFD version (GNU Binutils) 2.43.1.20241111]
+        ignore line: [COMPILER_PATH=G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/]
+        ignore line: [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/]
+        ignore line: [LIBRARY_PATH=G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/rv32imc/ilp32/]
+        ignore line: [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/]
+        ignore line: [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/]
+        ignore line: [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/riscv32-xilinx-elf/13.4.0/]
+        ignore line: [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.'\x0d]
+        ignore line: [[2/2] C:\\windows\\system32\\cmd.exe /C "cd . && G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\tps\\win64\\cmake-4.0.1\\bin\\cmake.exe -E rm -f libcmTC_b5b49.a && riscv64-unknown-elf-ar qc libcmTC_b5b49.a  CMakeFiles/cmTC_b5b49.dir/CMakeCCompilerABI.c.obj && G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\riscv64-unknown-elf-ranlib.exe libcmTC_b5b49.a && cd ."]
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/CMakeScratch/TryCompile-57raez"
+      binary: "G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/CMakeScratch/TryCompile-57raez"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "  -march=rv32imc_zicsr_zifencei -mabi=ilp32 -DSDT  -MMD -MP  -specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec -IG:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_LIBRARY_PATH: "G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/lib"
+      CMAKE_MODULE_PATH: "G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/CMakeScratch/TryCompile-57raez'
+        
+        Run Build Command(s): G:/PROGRAMY/Vivado/2026.1/Vitis/bin/ninja.exe -v cmTC_2411f
+        [1/2] G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\riscv64-unknown-elf-g++.exe   -march=rv32imc_zicsr_zifencei -mabi=ilp32 -DSDT  -MMD -MP  -specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec -IG:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include    -v -o CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj -c G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        Reading specs from G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec
+        COLLECT_GCC=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\x86_64-w64-mingw32\\usr\\bin\\riscv32-xilinx-elf\\riscv32-xilinx-elf-g++.exe
+        Target: riscv32-xilinx-elf
+        Configured with: ../../../../../../work-shared/gcc-13.4.0-r0/gcc-13.4.0/configure --build=x86_64-linux --host=x86_64-w64-mingw32 --target=riscv32-xilinx-elf --prefix=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr --exec_prefix=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr --bindir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf --sbindir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf --libexecdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/libexec/riscv32-xilinx-elf --datadir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share --sysconfdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/etc --sharedstatedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/com --localstatedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/var --libdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf --includedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/include --oldincludedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/include --infodir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share/info --mandir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/host --enable-clocale=generic --with-gnu-ld --enable-shared --enable-languages=c,c++,fortran --enable-threads=posix --enable-multilib --enable-c99 --enable-long-long --enable-libstdcxx-pch --program-prefix=riscv32-xilinx-elf- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/13.4.0 --with-build-time-tools=/host-native/usr/riscv32-xilinx-elf/bin --with-sysroot=/not/exist --with-build-sysroot=/host --with-plugin-ld=ld --enable-poison-system-directories --disable-static --disable-nls --enable-initfini-array --with-multilib-generator='rv32i-ilp32--a*zicsr*zifencei*zicbom;rv32ib-ilp32--a*zicsr*zifencei*zicbom;rv32ic-ilp32--a*zicsr*zifencei*zicbom;rv32icb-ilp32--a*zicsr*zifencei*zicbom;rv32im-ilp32--a*zicsr*zifencei*zicbom;rv32imb-ilp32--a*zicsr*zifencei*zicbom;rv32imc-ilp32--zicsr*zifencei*zicbom;rv32imcb-ilp32--a*zicsr*zifencei*zicbom;rv32imac-ilp32--b*zicbom;rv32imac_zicsr_zifencei-ilp32--b*zicbom;rv32imf_zicsr-ilp32f--b*a*zicsr*zifencei*zicbom;rv32imfc_zicsr-ilp32f--b*zifencei*zicbom;rv32imafc_zicsr-ilp32f--b*zifencei*zicbom;rv32imfdc_zicsr-ilp32d--b*a*zifencei*zicbom;rv64i-lp64--b*a*zicsr*zifencei*zicbom;rv64ic-lp64--b*a*zicsr*zifencei*zicbom;rv64im-lp64--b*a*zicsr*zifencei*zicbom;rv64imc-lp64--b*zicsr*zifencei*zicbom;rv64imac-lp64--b*zicsr*zifencei*zicbom;rv64imf_zicsr-lp64f-rv64imf-b*a*zifencei*zicbom;rv64imfc_zicsr-lp64f-rv64imfc-b*zifencei*zicbom;rv64imafc_zicsr-lp64f-rv64imafc-b*zifencei*zicbom;rv64imfdc_zicsr-lp64d-rv64imfdc-b*a*zifencei;rv64imafdcb_zicbom_zicsr_zifencei-lp64d--' --enable-multilib --disable-libstdcxx-pch --with-newlib --disable-threads --enable-plugins --with-gnu-as --disable-libitm --disable-tm-clone-registry --disable-nls --with-sysroot=/not/exist
+        Thread model: single
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.4.0 (GCC) 
+        COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_2411f.dir/'
+         G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/cc1plus.exe -quiet -v -I G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include -imultilib rv32imc/ilp32 -iprefix G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/ -isysroot G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf -MMD CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.d -MP -MQ CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj -D SDT G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_2411f.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o C:\\Users\\adamm\\AppData\\Local\\Temp\\ccvJKLgH.s
+        GNU C++17 (GCC) version 13.4.0 (riscv32-xilinx-elf)
+        	compiled by GNU C version 13.4.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../../riscv32-xilinx-elf/include"
+        ignoring duplicate directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include"
+        ignoring nonexistent directory "G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/lib/riscv32-xilinx-elf/13.4.0/include"
+        ignoring nonexistent directory "G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../include"
+        ignoring duplicate directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed"
+        ignoring nonexistent directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../../riscv32-xilinx-elf/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include
+         G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include
+         G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed
+         G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/include/c++/13.4.0
+         G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/include/c++/13.4.0/riscv32-xilinx-elf/rv32imc/ilp32
+         G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/include/c++/13.4.0/backward
+         G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/include
+        End of search list.
+        Compiler executable checksum: 69c73cc734bce2ea9e2ed5580c35b8f4
+        COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_2411f.dir/'
+         G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/as.exe -v -I G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\adamm\\AppData\\Local\\Temp\\ccvJKLgH.s
+        GNU assembler version 2.43.1 (riscv32-xilinx-elf) using BFD version (GNU Binutils) 2.43.1.20241111
+        COMPILER_PATH=G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/;G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/
+        LIBRARY_PATH=G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/rv32imc/ilp32/;G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/;G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/;G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/riscv32-xilinx-elf/13.4.0/;G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/
+        COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.'\x0d
+        [2/2] C:\\windows\\system32\\cmd.exe /C "cd . && G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\tps\\win64\\cmake-4.0.1\\bin\\cmake.exe -E rm -f libcmTC_2411f.a && riscv64-unknown-elf-ar qc libcmTC_2411f.a  CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj && G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\riscv64-unknown-elf-ranlib.exe libcmTC_2411f.a && cd ."
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:191 (message)"
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include]
+          add: [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include]
+          add: [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed]
+          add: [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/include/c++/13.4.0]
+          add: [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/include/c++/13.4.0/riscv32-xilinx-elf/rv32imc/ilp32]
+          add: [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/include/c++/13.4.0/backward]
+          add: [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/include]
+        end of search list found
+        collapse include dir [G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include] ==> [G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include]
+        collapse include dir [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include] ==> [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include]
+        collapse include dir [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed] ==> [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed]
+        collapse include dir [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/include/c++/13.4.0] ==> [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/riscv32-xilinx-elf/usr/include/c++/13.4.0]
+        collapse include dir [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/include/c++/13.4.0/riscv32-xilinx-elf/rv32imc/ilp32] ==> [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/riscv32-xilinx-elf/usr/include/c++/13.4.0/riscv32-xilinx-elf/rv32imc/ilp32]
+        collapse include dir [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/include/c++/13.4.0/backward] ==> [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/riscv32-xilinx-elf/usr/include/c++/13.4.0/backward]
+        collapse include dir [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/include] ==> [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/riscv32-xilinx-elf/usr/include]
+        implicit include dirs: [G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include;G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include;G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed;G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/riscv32-xilinx-elf/usr/include/c++/13.4.0;G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/riscv32-xilinx-elf/usr/include/c++/13.4.0/riscv32-xilinx-elf/rv32imc/ilp32;G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/riscv32-xilinx-elf/usr/include/c++/13.4.0/backward;G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/riscv32-xilinx-elf/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:227 (message)"
+      - "G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/CMakeFiles/CMakeScratch/TryCompile-57raez']
+        ignore line: []
+        ignore line: [Run Build Command(s): G:/PROGRAMY/Vivado/2026.1/Vitis/bin/ninja.exe -v cmTC_2411f]
+        ignore line: [[1/2] G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\riscv64-unknown-elf-g++.exe   -march=rv32imc_zicsr_zifencei -mabi=ilp32 -DSDT  -MMD -MP  -specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec -IG:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include    -v -o CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj -c G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [Reading specs from G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec]
+        ignore line: [COLLECT_GCC=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\x86_64-w64-mingw32\\usr\\bin\\riscv32-xilinx-elf\\riscv32-xilinx-elf-g++.exe]
+        ignore line: [Target: riscv32-xilinx-elf]
+        ignore line: [Configured with: ../../../../../../work-shared/gcc-13.4.0-r0/gcc-13.4.0/configure --build=x86_64-linux --host=x86_64-w64-mingw32 --target=riscv32-xilinx-elf --prefix=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr --exec_prefix=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr --bindir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf --sbindir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf --libexecdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/libexec/riscv32-xilinx-elf --datadir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share --sysconfdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/etc --sharedstatedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/com --localstatedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/var --libdir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf --includedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/include --oldincludedir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/include --infodir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share/info --mandir=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/host --enable-clocale=generic --with-gnu-ld --enable-shared --enable-languages=c,c++,fortran --enable-threads=posix --enable-multilib --enable-c99 --enable-long-long --enable-libstdcxx-pch --program-prefix=riscv32-xilinx-elf- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/13.4.0 --with-build-time-tools=/host-native/usr/riscv32-xilinx-elf/bin --with-sysroot=/not/exist --with-build-sysroot=/host --with-plugin-ld=ld --enable-poison-system-directories --disable-static --disable-nls --enable-initfini-array --with-multilib-generator='rv32i-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32ib-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32ic-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32icb-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32im-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32imb-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32imc-ilp32--zicsr*zifencei*zicbom]
+        ignore line: [rv32imcb-ilp32--a*zicsr*zifencei*zicbom]
+        ignore line: [rv32imac-ilp32--b*zicbom]
+        ignore line: [rv32imac_zicsr_zifencei-ilp32--b*zicbom]
+        ignore line: [rv32imf_zicsr-ilp32f--b*a*zicsr*zifencei*zicbom]
+        ignore line: [rv32imfc_zicsr-ilp32f--b*zifencei*zicbom]
+        ignore line: [rv32imafc_zicsr-ilp32f--b*zifencei*zicbom]
+        ignore line: [rv32imfdc_zicsr-ilp32d--b*a*zifencei*zicbom]
+        ignore line: [rv64i-lp64--b*a*zicsr*zifencei*zicbom]
+        ignore line: [rv64ic-lp64--b*a*zicsr*zifencei*zicbom]
+        ignore line: [rv64im-lp64--b*a*zicsr*zifencei*zicbom]
+        ignore line: [rv64imc-lp64--b*zicsr*zifencei*zicbom]
+        ignore line: [rv64imac-lp64--b*zicsr*zifencei*zicbom]
+        ignore line: [rv64imf_zicsr-lp64f-rv64imf-b*a*zifencei*zicbom]
+        ignore line: [rv64imfc_zicsr-lp64f-rv64imfc-b*zifencei*zicbom]
+        ignore line: [rv64imafc_zicsr-lp64f-rv64imafc-b*zifencei*zicbom]
+        ignore line: [rv64imfdc_zicsr-lp64d-rv64imfdc-b*a*zifencei]
+        ignore line: [rv64imafdcb_zicbom_zicsr_zifencei-lp64d--' --enable-multilib --disable-libstdcxx-pch --with-newlib --disable-threads --enable-plugins --with-gnu-as --disable-libitm --disable-tm-clone-registry --disable-nls --with-sysroot=/not/exist]
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.4.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_2411f.dir/']
+        ignore line: [ G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/cc1plus.exe -quiet -v -I G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include -imultilib rv32imc/ilp32 -iprefix G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/ -isysroot G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf -MMD CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.d -MP -MQ CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj -D SDT G:/PROGRAMY/Vivado/2026.1/Vitis/tps/win64/cmake-4.0.1/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_2411f.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -march=rv32imc_zicsr_zifencei -version -o C:\\Users\\adamm\\AppData\\Local\\Temp\\ccvJKLgH.s]
+        ignore line: [GNU C++17 (GCC) version 13.4.0 (riscv32-xilinx-elf)]
+        ignore line: [	compiled by GNU C version 13.4.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../../riscv32-xilinx-elf/include"]
+        ignore line: [ignoring duplicate directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include"]
+        ignore line: [ignoring nonexistent directory "G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/lib/riscv32-xilinx-elf/13.4.0/include"]
+        ignore line: [ignoring nonexistent directory "G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../include"]
+        ignore line: [ignoring duplicate directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/lib/riscv32-xilinx-elf/gcc/../../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/../../../../../riscv32-xilinx-elf/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include]
+        ignore line: [ G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include]
+        ignore line: [ G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/include-fixed]
+        ignore line: [ G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/include/c++/13.4.0]
+        ignore line: [ G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/include/c++/13.4.0/riscv32-xilinx-elf/rv32imc/ilp32]
+        ignore line: [ G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/include/c++/13.4.0/backward]
+        ignore line: [ G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 69c73cc734bce2ea9e2ed5580c35b8f4]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_2411f.dir/']
+        ignore line: [ G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/as.exe -v -I G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include --traditional-format -march=rv32imc_zicsr_zifencei -march=rv32imc_zicsr_zifencei -mabi=ilp32 -misa-spec=20191213 -o CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\adamm\\AppData\\Local\\Temp\\ccvJKLgH.s]
+        ignore line: [GNU assembler version 2.43.1 (riscv32-xilinx-elf) using BFD version (GNU Binutils) 2.43.1.20241111]
+        ignore line: [COMPILER_PATH=G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/]
+        ignore line: [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../libexec/riscv32-xilinx-elf/gcc/]
+        ignore line: [LIBRARY_PATH=G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/rv32imc/ilp32/]
+        ignore line: [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/riscv32-xilinx-elf/13.4.0/]
+        ignore line: [G:/PROGRAMY/Vivado/2026.1/gnu/riscv/nt/x86_64-w64-mingw32/usr/bin/riscv32-xilinx-elf/../../lib/riscv32-xilinx-elf/gcc/]
+        ignore line: [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/riscv32-xilinx-elf/13.4.0/]
+        ignore line: [G:/PROGRAMY/Vivado/2026.1/Vitis/gnu/riscv/nt/bin//../riscv32-xilinx-elf/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='--sysroot=G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\\\..\\riscv32-xilinx-elf' '-march=rv32imc_zicsr_zifencei' '-mabi=ilp32' '-D' 'SDT' '-MMD' '-MP' '-specs=G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/Xilinx.spec' '-I' 'G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/include' '-v' '-o' 'CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-misa-spec=20191213' '-march=rv32imc_zicsr_zifencei' '-dumpdir' 'CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.'\x0d]
+        ignore line: [[2/2] C:\\windows\\system32\\cmd.exe /C "cd . && G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\tps\\win64\\cmake-4.0.1\\bin\\cmake.exe -E rm -f libcmTC_2411f.a && riscv64-unknown-elf-ar qc libcmTC_2411f.a  CMakeFiles/cmTC_2411f.dir/CMakeCXXCompilerABI.cpp.obj && G:\\PROGRAMY\\Vivado\\2026.1\\Vitis\\gnu\\riscv\\nt\\bin\\riscv64-unknown-elf-ranlib.exe libcmTC_2411f.a && cd ."]
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+...

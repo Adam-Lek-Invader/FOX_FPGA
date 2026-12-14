@@ -1,0 +1,18 @@
+{
+	"InstallScripts" : 
+	[
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/standalone/src/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/standalone/src/common/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/standalone/src/common/intr/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/standalone/src/riscv/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/bram/src/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/common/src/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/uartlite/src/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/xiltimer/src/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/xiltimer/src/core/cmake_install.cmake",
+		"G:/KODY/Verilog/FOX_FPGA/platform_softCPU/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp/libsrc/xiltimer/src/core/default_timer/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

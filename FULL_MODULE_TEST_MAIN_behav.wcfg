@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="FULL_MODULE_TEST_MAIN_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="FULL_MODULE_TEST_MAIN" />
+            <top_module name="\$unit_can_defines_v_198064774 " />
+            <top_module name="glbl" />
+            <top_module name="ipif_pkg" />
+            <top_module name="lmb_bram_if_funcs" />
+            <top_module name="mdm_funcs" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="308.710992 us"></ZoomStartTime>
+      <ZoomEndTime time="316.827802 us"></ZoomEndTime>
+      <Cursor1Time time="310.775508 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="199"></NameColumnWidth>
+      <ValueColumnWidth column_width="158"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="17" />
+   <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FULL_MODULE_TEST_MAIN/CLK100MHZ" type="logic">
+      <obj_property name="ElementShortName">CLK100MHZ</obj_property>
+      <obj_property name="ObjectShortName">CLK100MHZ</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/manual_data" type="array">
+      <obj_property name="ElementShortName">manual_data[11:0]</obj_property>
+      <obj_property name="ObjectShortName">manual_data[11:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/RiseDetection/out_rise_pulse" type="logic">
+      <obj_property name="ElementShortName">out_rise_pulse</obj_property>
+      <obj_property name="ObjectShortName">out_rise_pulse</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/manual_en" type="logic">
+      <obj_property name="ElementShortName">manual_en</obj_property>
+      <obj_property name="ObjectShortName">manual_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/xadc_syn" type="logic">
+      <obj_property name="ElementShortName">xadc_syn</obj_property>
+      <obj_property name="ObjectShortName">xadc_syn</obj_property>
+   </wvobject>
+   <wvobject fp_name="group31" type="group">
+      <obj_property name="label">XADC_syn_internal</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/xadc_state" type="array">
+         <obj_property name="ElementShortName">xadc_state[2:0]</obj_property>
+         <obj_property name="ObjectShortName">xadc_state[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/xadc_clk_cnt" type="array">
+         <obj_property name="ElementShortName">xadc_clk_cnt[2:0]</obj_property>
+         <obj_property name="ObjectShortName">xadc_clk_cnt[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/manual_EOC" type="logic">
+         <obj_property name="ElementShortName">manual_EOC</obj_property>
+         <obj_property name="ObjectShortName">manual_EOC</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/manual_EOS" type="logic">
+         <obj_property name="ElementShortName">manual_EOS</obj_property>
+         <obj_property name="ObjectShortName">manual_EOS</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/led" type="array">
+      <obj_property name="ElementShortName">led[3:0]</obj_property>
+      <obj_property name="ObjectShortName">led[3:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/led0_b" type="logic">
+      <obj_property name="ElementShortName">led0_b</obj_property>
+      <obj_property name="ObjectShortName">led0_b</obj_property>
+   </wvobject>
+   <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="group52" type="group">
+      <obj_property name="label">XADC_controller</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/sw" type="array">
+         <obj_property name="ElementShortName">sw[2:0]</obj_property>
+         <obj_property name="ObjectShortName">sw[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/temp" type="array">
+         <obj_property name="ElementShortName">temp[11:0]</obj_property>
+         <obj_property name="ObjectShortName">temp[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/adc4" type="array">
+         <obj_property name="ElementShortName">adc4[11:0]</obj_property>
+         <obj_property name="ObjectShortName">adc4[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/adc5" type="array">
+         <obj_property name="ElementShortName">adc5[11:0]</obj_property>
+         <obj_property name="ObjectShortName">adc5[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/adc6" type="array">
+         <obj_property name="ElementShortName">adc6[11:0]</obj_property>
+         <obj_property name="ObjectShortName">adc6[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/adc7" type="array">
+         <obj_property name="ElementShortName">adc7[11:0]</obj_property>
+         <obj_property name="ObjectShortName">adc7[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/data_ready" type="logic">
+         <obj_property name="ElementShortName">data_ready</obj_property>
+         <obj_property name="ObjectShortName">data_ready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/t_valid" type="logic">
+         <obj_property name="ElementShortName">t_valid</obj_property>
+         <obj_property name="ObjectShortName">t_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/clk_ticks_per_seq" type="array">
+         <obj_property name="ElementShortName">clk_ticks_per_seq[31:0]</obj_property>
+         <obj_property name="ObjectShortName">clk_ticks_per_seq[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/inst/cur_read" type="array">
+         <obj_property name="ElementShortName">cur_read[2:0]</obj_property>
+         <obj_property name="ObjectShortName">cur_read[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/inst/state" type="array">
+         <obj_property name="ElementShortName">state[1:0]</obj_property>
+         <obj_property name="ObjectShortName">state[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/inst/manual_en" type="logic">
+         <obj_property name="ElementShortName">manual_en</obj_property>
+         <obj_property name="ObjectShortName">manual_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/inst/EOS" type="logic">
+         <obj_property name="ElementShortName">EOS</obj_property>
+         <obj_property name="ObjectShortName">EOS</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/XADC_controller_block/inst/EOC" type="logic">
+         <obj_property name="ElementShortName">EOC</obj_property>
+         <obj_property name="ObjectShortName">EOC</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group48" type="group">
+      <obj_property name="label">FIFO_of_XADC_samples</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/FIFO_of_XADC_samples/inst/FIFO_buffer" type="array">
+         <obj_property name="ElementShortName">FIFO_buffer[2:0][11:0]</obj_property>
+         <obj_property name="ObjectShortName">FIFO_buffer[2:0][11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/FIFO_of_XADC_samples/inst/out_data" type="array">
+         <obj_property name="ElementShortName">out_data[11:0]</obj_property>
+         <obj_property name="ObjectShortName">out_data[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/FIFO_of_XADC_samples/inst/in_data" type="array">
+         <obj_property name="ElementShortName">in_data[11:0]</obj_property>
+         <obj_property name="ObjectShortName">in_data[11:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group52" type="group">
+      <obj_property name="label">MovingSum_flare_detect</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/MovingSum_for_Detection/inst/in_new_data_flag" type="logic">
+         <obj_property name="ElementShortName">in_new_data_flag</obj_property>
+         <obj_property name="ObjectShortName">in_new_data_flag</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/MovingSum_for_Detection/inst/out_calc_done" type="logic">
+         <obj_property name="ElementShortName">out_calc_done</obj_property>
+         <obj_property name="ObjectShortName">out_calc_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/MovingSum_for_Detection/inst/in_data_to_add" type="array">
+         <obj_property name="ElementShortName">in_data_to_add[11:0]</obj_property>
+         <obj_property name="ObjectShortName">in_data_to_add[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/MovingSum_for_Detection/inst/in_data_to_subt" type="array">
+         <obj_property name="ElementShortName">in_data_to_subt[11:0]</obj_property>
+         <obj_property name="ObjectShortName">in_data_to_subt[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/MovingSum_for_Detection/inst/out_cur_sum" type="array">
+         <obj_property name="ElementShortName">out_cur_sum[15:0]</obj_property>
+         <obj_property name="ObjectShortName">out_cur_sum[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/MovingSum_for_Detection/inst/out_prev_sum" type="array">
+         <obj_property name="ElementShortName">out_prev_sum[15:0]</obj_property>
+         <obj_property name="ObjectShortName">out_prev_sum[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/MovingSum_for_Detection/inst/state" type="array">
+         <obj_property name="ElementShortName">state[31:0]</obj_property>
+         <obj_property name="ObjectShortName">state[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/MovingSum_for_Detection/inst/data_after_adder" type="array">
+         <obj_property name="ElementShortName">data_after_adder[15:0]</obj_property>
+         <obj_property name="ObjectShortName">data_after_adder[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/MovingSum_for_Detection/inst/after_sub" type="array">
+         <obj_property name="ElementShortName">after_sub[16:0]</obj_property>
+         <obj_property name="ObjectShortName">after_sub[16:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group60" type="group">
+      <obj_property name="label">Rise_detection</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/RiseDetection/inst/in_flag_input_ready" type="logic">
+         <obj_property name="ElementShortName">in_flag_input_ready</obj_property>
+         <obj_property name="ObjectShortName">in_flag_input_ready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/RiseDetection/inst/out_rise_pulse" type="logic">
+         <obj_property name="ElementShortName">out_rise_pulse</obj_property>
+         <obj_property name="ObjectShortName">out_rise_pulse</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/RiseDetection/inst/out_EOD" type="logic">
+         <obj_property name="ElementShortName">out_EOD</obj_property>
+         <obj_property name="ObjectShortName">out_EOD</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/RiseDetection/inst/state" type="array">
+         <obj_property name="ElementShortName">state[31:0]</obj_property>
+         <obj_property name="ObjectShortName">state[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/RiseDetection/inst/out_rise_sol" type="array">
+         <obj_property name="ElementShortName">out_rise_sol[25:0]</obj_property>
+         <obj_property name="ObjectShortName">out_rise_sol[25:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/RiseDetection/inst/in_cur_data" type="array">
+         <obj_property name="ElementShortName">in_cur_data[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in_cur_data[15:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/RiseDetection/inst/in_past_data" type="array">
+         <obj_property name="ElementShortName">in_past_data[15:0]</obj_property>
+         <obj_property name="ObjectShortName">in_past_data[15:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group444" type="group">
+      <obj_property name="label">DEBUG_PWM_LED</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DEBUG_PWM_fade_0/inst/PWM_duty" type="array">
+         <obj_property name="ElementShortName">PWM_duty[9:0]</obj_property>
+         <obj_property name="ObjectShortName">PWM_duty[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DEBUG_PWM_fade_0/inst/PWM_cur_cycle" type="array">
+         <obj_property name="ElementShortName">PWM_cur_cycle[9:0]</obj_property>
+         <obj_property name="ObjectShortName">PWM_cur_cycle[9:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DEBUG_PWM_fade_0/inst/en_pulse" type="logic">
+         <obj_property name="ElementShortName">en_pulse</obj_property>
+         <obj_property name="ObjectShortName">en_pulse</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DEBUG_PWM_fade_0/inst/out_PWM" type="logic">
+         <obj_property name="ElementShortName">out_PWM</obj_property>
+         <obj_property name="ObjectShortName">out_PWM</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DEBUG_PWM_fade_0/inst/en" type="logic">
+         <obj_property name="ElementShortName">en</obj_property>
+         <obj_property name="ObjectShortName">en</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group59" type="group">
+      <obj_property name="label">ADC_Fusion</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/i_clk" type="logic">
+         <obj_property name="ElementShortName">i_clk</obj_property>
+         <obj_property name="ObjectShortName">i_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/i_rst" type="logic">
+         <obj_property name="ElementShortName">i_rst</obj_property>
+         <obj_property name="ObjectShortName">i_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/i_read_valid" type="logic">
+         <obj_property name="ElementShortName">i_read_valid</obj_property>
+         <obj_property name="ObjectShortName">i_read_valid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/i_ADC1" type="array">
+         <obj_property name="ElementShortName">i_ADC1[11:0]</obj_property>
+         <obj_property name="ObjectShortName">i_ADC1[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/i_ADC2" type="array">
+         <obj_property name="ElementShortName">i_ADC2[11:0]</obj_property>
+         <obj_property name="ObjectShortName">i_ADC2[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/i_ADC3" type="array">
+         <obj_property name="ElementShortName">i_ADC3[11:0]</obj_property>
+         <obj_property name="ObjectShortName">i_ADC3[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/o_FusedReadings" type="array">
+         <obj_property name="ElementShortName">o_FusedReadings[11:0]</obj_property>
+         <obj_property name="ObjectShortName">o_FusedReadings[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/o_data_valid_pulse" type="logic">
+         <obj_property name="ElementShortName">o_data_valid_pulse</obj_property>
+         <obj_property name="ObjectShortName">o_data_valid_pulse</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/o_ADC_ERROR" type="logic">
+         <obj_property name="ElementShortName">o_ADC_ERROR</obj_property>
+         <obj_property name="ObjectShortName">o_ADC_ERROR</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/inst/state" type="array">
+         <obj_property name="ElementShortName">state[2:0]</obj_property>
+         <obj_property name="ObjectShortName">state[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/inst/division_state" type="array">
+         <obj_property name="ElementShortName">division_state[2:0]</obj_property>
+         <obj_property name="ObjectShortName">division_state[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/inst/ADC_accumulator" type="array">
+         <obj_property name="ElementShortName">ADC_accumulator[13:0]</obj_property>
+         <obj_property name="ObjectShortName">ADC_accumulator[13:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/inst/comp_good" type="array">
+         <obj_property name="ElementShortName">comp_good[2:0]</obj_property>
+         <obj_property name="ObjectShortName">comp_good[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/inst/comp_good_cnt" type="array">
+         <obj_property name="ElementShortName">comp_good_cnt[1:0]</obj_property>
+         <obj_property name="ObjectShortName">comp_good_cnt[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="group194" type="group">
+         <obj_property name="label">comp_vals</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+         <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/inst/ADC_read_buff" type="array">
+            <obj_property name="ElementShortName">ADC_read_buff[2:0][11:0]</obj_property>
+            <obj_property name="ObjectShortName">ADC_read_buff[2:0][11:0]</obj_property>
+            <obj_property name="Radix">HEXRADIX</obj_property>
+         </wvobject>
+         <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/inst/w_adc_upper_bound" type="array">
+            <obj_property name="ElementShortName">w_adc_upper_bound[2:0][20:0]</obj_property>
+            <obj_property name="ObjectShortName">w_adc_upper_bound[2:0][20:0]</obj_property>
+            <obj_property name="Radix">HEXRADIX</obj_property>
+            <obj_property name="radix_realType">UNSIGNEDFIXEDPOINTRADIX</obj_property>
+            <obj_property name="radix_fractionWidth">8</obj_property>
+            <obj_property name="radix_otherWidth">0</obj_property>
+         </wvobject>
+         <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/DiodeReadingsFusion_0/inst/w_adc_lower_bound" type="array">
+            <obj_property name="ElementShortName">w_adc_lower_bound[2:0][19:0]</obj_property>
+            <obj_property name="ObjectShortName">w_adc_lower_bound[2:0][19:0]</obj_property>
+            <obj_property name="Radix">HEXRADIX</obj_property>
+            <obj_property name="radix_realType">UNSIGNEDFIXEDPOINTRADIX</obj_property>
+            <obj_property name="radix_fractionWidth">7</obj_property>
+            <obj_property name="radix_otherWidth">0</obj_property>
+         </wvobject>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group60" type="group">
+      <obj_property name="label">ADC_Averaging</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/ADC_averaging_0/i_clk" type="logic">
+         <obj_property name="ElementShortName">i_clk</obj_property>
+         <obj_property name="ObjectShortName">i_clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/ADC_averaging_0/i_rst" type="logic">
+         <obj_property name="ElementShortName">i_rst</obj_property>
+         <obj_property name="ObjectShortName">i_rst</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/ADC_averaging_0/i_data_valid_pulse" type="logic">
+         <obj_property name="ElementShortName">i_data_valid_pulse</obj_property>
+         <obj_property name="ObjectShortName">i_data_valid_pulse</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/ADC_averaging_0/i_data" type="array">
+         <obj_property name="ElementShortName">i_data[11:0]</obj_property>
+         <obj_property name="ObjectShortName">i_data[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/ADC_averaging_0/o_data" type="array">
+         <obj_property name="ElementShortName">o_data[11:0]</obj_property>
+         <obj_property name="ObjectShortName">o_data[11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/FULL_MODULE_TEST_MAIN/ft001_inst/DUT/softCPU_i/ADC_averaging_0/o_data_valid_pulse" type="logic">
+         <obj_property name="ElementShortName">o_data_valid_pulse</obj_property>
+         <obj_property name="ObjectShortName">o_data_valid_pulse</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

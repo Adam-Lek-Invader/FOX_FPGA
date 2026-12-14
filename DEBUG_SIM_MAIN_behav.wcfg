@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="DEBUG_SIM_MAIN_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="DEBUG_SIM_MAIN" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="348.334 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,348.334 ns"></ZoomEndTime>
+      <Cursor1Time time="515.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="243"></NameColumnWidth>
+      <ValueColumnWidth column_width="77"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="6" />
+   <wvobject fp_name="/DEBUG_SIM_MAIN/done" type="array">
+      <obj_property name="ElementShortName">done[2:0]</obj_property>
+      <obj_property name="ObjectShortName">done[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/DEBUG_SIM_MAIN/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="group3" type="group">
+      <obj_property name="label">binLeds_0</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/binary_on_leds_sim_0_inst/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/binary_on_leds_sim_0_inst/done" type="logic">
+         <obj_property name="ElementShortName">done</obj_property>
+         <obj_property name="ObjectShortName">done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/binary_on_leds_sim_0_inst/sw" type="array">
+         <obj_property name="ElementShortName">sw[2:0]</obj_property>
+         <obj_property name="ObjectShortName">sw[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/binary_on_leds_sim_0_inst/ADC_read" type="array">
+         <obj_property name="ElementShortName">ADC_read[4:0][11:0]</obj_property>
+         <obj_property name="ObjectShortName">ADC_read[4:0][11:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/binary_on_leds_sim_0_inst/w_LEDS" type="array">
+         <obj_property name="ElementShortName">w_LEDS[3:0]</obj_property>
+         <obj_property name="ObjectShortName">w_LEDS[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/binary_on_leds_sim_0_inst/clk_cnt" type="array">
+         <obj_property name="ElementShortName">clk_cnt[11:0]</obj_property>
+         <obj_property name="ObjectShortName">clk_cnt[11:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group44" type="group">
+      <obj_property name="label">PWM_FADE_cont_det</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/w_out_PWM" type="logic">
+         <obj_property name="ElementShortName">w_out_PWM</obj_property>
+         <obj_property name="ObjectShortName">w_out_PWM</obj_property>
+      </wvobject>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/en_pulse" type="logic">
+         <obj_property name="ElementShortName">en_pulse</obj_property>
+         <obj_property name="ObjectShortName">en_pulse</obj_property>
+      </wvobject>
+      <wvobject fp_name="group55" type="group">
+         <obj_property name="label">PWM</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/clk" type="logic">
+            <obj_property name="ElementShortName">clk</obj_property>
+            <obj_property name="ObjectShortName">clk</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/en_pulse" type="logic">
+            <obj_property name="ElementShortName">en_pulse</obj_property>
+            <obj_property name="ObjectShortName">en_pulse</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/out_PWM" type="logic">
+            <obj_property name="ElementShortName">out_PWM</obj_property>
+            <obj_property name="ObjectShortName">out_PWM</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/PWM_cycle_clk" type="logic">
+            <obj_property name="ElementShortName">PWM_cycle_clk</obj_property>
+            <obj_property name="ObjectShortName">PWM_cycle_clk</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/PWM_internal_clk" type="logic">
+            <obj_property name="ElementShortName">PWM_internal_clk</obj_property>
+            <obj_property name="ObjectShortName">PWM_internal_clk</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/PWM_duty" type="array">
+            <obj_property name="ElementShortName">PWM_duty[9:0]</obj_property>
+            <obj_property name="ObjectShortName">PWM_duty[9:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/PWM_cur_cycle" type="array">
+            <obj_property name="ElementShortName">PWM_cur_cycle[9:0]</obj_property>
+            <obj_property name="ObjectShortName">PWM_cur_cycle[9:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/en" type="logic">
+            <obj_property name="ElementShortName">en</obj_property>
+            <obj_property name="ObjectShortName">en</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/PWM_fade_cnt" type="array">
+            <obj_property name="ElementShortName">PWM_fade_cnt[9:0]</obj_property>
+            <obj_property name="ObjectShortName">PWM_fade_cnt[9:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/clk_cnt" type="array">
+            <obj_property name="ElementShortName">clk_cnt[7:0]</obj_property>
+            <obj_property name="ObjectShortName">clk_cnt[7:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/PWM_RES" type="array">
+            <obj_property name="ElementShortName">PWM_RES[31:0]</obj_property>
+            <obj_property name="ObjectShortName">PWM_RES[31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/MAIN_CLK_PRE" type="array">
+            <obj_property name="ElementShortName">MAIN_CLK_PRE[31:0]</obj_property>
+            <obj_property name="ObjectShortName">MAIN_CLK_PRE[31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/DEBUG_PWM_fade_0/CLK_CNT_N" type="array">
+            <obj_property name="ElementShortName">CLK_CNT_N[31:0]</obj_property>
+            <obj_property name="ObjectShortName">CLK_CNT_N[31:0]</obj_property>
+         </wvobject>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group45" type="group">
+      <obj_property name="label">PWM_FADE_sim0</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/done" type="logic">
+         <obj_property name="ElementShortName">done</obj_property>
+         <obj_property name="ObjectShortName">done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/w_out_PWM" type="logic">
+         <obj_property name="ElementShortName">w_out_PWM</obj_property>
+         <obj_property name="ObjectShortName">w_out_PWM</obj_property>
+      </wvobject>
+      <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/en_pulse" type="logic">
+         <obj_property name="ElementShortName">en_pulse</obj_property>
+         <obj_property name="ObjectShortName">en_pulse</obj_property>
+      </wvobject>
+      <wvobject fp_name="group69" type="group">
+         <obj_property name="label">PWM</obj_property>
+         <obj_property name="DisplayName">label</obj_property>
+         <obj_property name="isExpanded"></obj_property>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/clk" type="logic">
+            <obj_property name="ElementShortName">clk</obj_property>
+            <obj_property name="ObjectShortName">clk</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/en_pulse" type="logic">
+            <obj_property name="ElementShortName">en_pulse</obj_property>
+            <obj_property name="ObjectShortName">en_pulse</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/out_PWM" type="logic">
+            <obj_property name="ElementShortName">out_PWM</obj_property>
+            <obj_property name="ObjectShortName">out_PWM</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/PWM_cycle_clk" type="logic">
+            <obj_property name="ElementShortName">PWM_cycle_clk</obj_property>
+            <obj_property name="ObjectShortName">PWM_cycle_clk</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/PWM_internal_clk" type="logic">
+            <obj_property name="ElementShortName">PWM_internal_clk</obj_property>
+            <obj_property name="ObjectShortName">PWM_internal_clk</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/PWM_duty" type="array">
+            <obj_property name="ElementShortName">PWM_duty[9:0]</obj_property>
+            <obj_property name="ObjectShortName">PWM_duty[9:0]</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/PWM_cur_cycle" type="array">
+            <obj_property name="ElementShortName">PWM_cur_cycle[9:0]</obj_property>
+            <obj_property name="ObjectShortName">PWM_cur_cycle[9:0]</obj_property>
+            <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/en" type="logic">
+            <obj_property name="ElementShortName">en</obj_property>
+            <obj_property name="ObjectShortName">en</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/PWM_fade_cnt" type="array">
+            <obj_property name="ElementShortName">PWM_fade_cnt[9:0]</obj_property>
+            <obj_property name="ObjectShortName">PWM_fade_cnt[9:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/clk_cnt" type="array">
+            <obj_property name="ElementShortName">clk_cnt[7:0]</obj_property>
+            <obj_property name="ObjectShortName">clk_cnt[7:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/PWM_RES" type="array">
+            <obj_property name="ElementShortName">PWM_RES[31:0]</obj_property>
+            <obj_property name="ObjectShortName">PWM_RES[31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/MAIN_CLK_PRE" type="array">
+            <obj_property name="ElementShortName">MAIN_CLK_PRE[31:0]</obj_property>
+            <obj_property name="ObjectShortName">MAIN_CLK_PRE[31:0]</obj_property>
+         </wvobject>
+         <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_sim_0_inst/DEBUG_PWM_fade_0/CLK_CNT_N" type="array">
+            <obj_property name="ElementShortName">CLK_CNT_N[31:0]</obj_property>
+            <obj_property name="ObjectShortName">CLK_CNT_N[31:0]</obj_property>
+         </wvobject>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="/DEBUG_SIM_MAIN/PWM_FADE_const_detect_sim_ints/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+</wave_config>
